@@ -14,9 +14,11 @@ Welcome to the MyReact wiki!
     * etiqueta hr
     * etiqueta ul con li
     * etiqueta ol con li
-    * etiqueta img
-       ```
-        <img alt="texto" src="url-imagen"> 
-       ```
+    * etiqueta `        <img alt="texto" src="url-imagen">       `
+    * etiqueta `<a href="link"></a>  `
+    * etiqueta table con tr y td
+    * etiqueta form con label e input  
+                    con select  
+                    con input de type submit
 
 
