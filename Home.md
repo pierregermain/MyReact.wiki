@@ -16,7 +16,7 @@ Welcome to the MyReact wiki!
     * etiqueta ol con li
     * etiqueta img
        ```
-<img alt="texto" src="url-imagen"> 
+        <img alt="texto" src="url-imagen"> 
        ```
 
 
