@@ -1,6 +1,8 @@
 Welcome to the MyReact wiki!
 
-# Html
+# 1. Repaso HTML , CSS y JS
+
+## Html
 
 * DOCTYPE definimos html
 * etiqueta HTML
@@ -20,5 +22,14 @@ Welcome to the MyReact wiki!
     * etiqueta form con label e input  
                     con select  
                     con input de type submit
+
+
+## CSS
+
+
+
+
+
+
 
 
