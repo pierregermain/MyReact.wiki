@@ -1,4 +1,4 @@
-Welcome to the MyReact wiki!
+# React wiki!
 
 # 1. Repaso HTML , CSS y JS
 
