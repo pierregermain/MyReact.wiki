@@ -10,5 +10,6 @@ https://github.com/pierregermain/MyReact/commit/1153af0392d996e94caeebb352d0531b
 
 ## Adaptar maquetación al proyecto
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31684982#content
+https://github.com/pierregermain/MyReact/commit/5ffd0c1a4a1290f7449b7ddc8d76b03bd2818404
+
 
