@@ -14,5 +14,10 @@ https://github.com/pierregermain/MyReact/commit/5ffd0c1a4a1290f7449b7ddc8d76b03b
 
 ### Componizar la maqueta
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31684984#content
+https://github.com/pierregermain/MyReact/commit/ba4e798f1969bca23f6c519e48fdd8e0c049dbc6
+
+# Componente Crear : Local Storage
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31684988#content
+
 
