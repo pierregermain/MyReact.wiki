@@ -14,6 +14,5 @@ https://github.com/pierregermain/MyReact/commit/5ffd0c1a4a1290f7449b7ddc8d76b03b
 
 ### Componizar la maqueta
 
-
-
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31684984#content
 
