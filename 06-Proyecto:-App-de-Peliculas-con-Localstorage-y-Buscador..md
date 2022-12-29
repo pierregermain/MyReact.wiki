@@ -18,6 +18,12 @@ https://github.com/pierregermain/MyReact/commit/ba4e798f1969bca23f6c519e48fdd8e0
 
 # Componente Crear : Local Storage
 
+## Obtener datos del Form 
+
+https://github.com/pierregermain/MyReact/commit/ee066d8978fa010d10f361c44892986d384a8f8d
+
+## Guardar datos del Form
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31684988#content
 
 
