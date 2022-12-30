@@ -38,6 +38,8 @@ https://github.com/pierregermain/MyReact/commit/6901a27cc1d5968af54a15e9b4614799
 
 ## Hacer más reusable el código
 
+https://github.com/pierregermain/MyReact/commit/182e0c4c98e354222165ed8e5f4a3d05ef5d974e
 
+# Listado de pelis
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31707096#content
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31707098#content
