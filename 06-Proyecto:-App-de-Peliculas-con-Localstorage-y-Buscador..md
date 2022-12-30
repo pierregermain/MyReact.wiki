@@ -32,4 +32,12 @@ https://github.com/pierregermain/MyReact/commit/2a20bb96b11c917a3c90e42ecec97bb1
 
 # Uso de Helper
 
+## Mover codigo desde una función a un helper
+
+https://github.com/pierregermain/MyReact/commit/6901a27cc1d5968af54a15e9b46147997b0f1aeb
+
+## Hacer más reusable el código
+
+
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31707096#content
