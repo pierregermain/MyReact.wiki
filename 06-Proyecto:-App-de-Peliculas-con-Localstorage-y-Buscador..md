@@ -42,4 +42,10 @@ https://github.com/pierregermain/MyReact/commit/182e0c4c98e354222165ed8e5f4a3d05
 
 # Listado de pelis
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31707098#content
+## Obtener Listado desde el local storage sin refrescar
+
+https://github.com/pierregermain/MyReact/commit/f695bad5733cd9273ab4013a434758109d8026ac
+
+## Obtener Listado desde el local storage instantáneamente
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31707104#content
