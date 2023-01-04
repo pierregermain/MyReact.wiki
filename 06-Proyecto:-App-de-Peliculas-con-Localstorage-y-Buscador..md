@@ -68,13 +68,7 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
 
 ## Actualizar datos en la UI y localstorage con el componente editar
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724051#content
-
-https://github.com/pierregermain/MyReact/commit/79df205cb4dbf3e2ef07e57934770dfd3ba351d3
-
-## Fix componente Editar
-
-(...)
+https://github.com/pierregermain/MyReact/commit/69230eea4769a4e72cc4d73e4ec954cc4ff9ab22
 
 # Componente Buscador
 
