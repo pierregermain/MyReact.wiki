@@ -59,12 +59,11 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
 
 https://github.com/pierregermain/MyReact/commit/07885c9807ff84ff862fcb7b8533be43ecb83e19
 
-# Editar Peli
+# Componente Editar Pelicula
 
 ## Creación del componente Editar que obtiene los datos de la peli a ser editada
 
 https://github.com/pierregermain/MyReact/commit/e9d8853ed4fcd5366ad3dcc1a912ac84bf802af2
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724050#content
 
 ## Actualizar datos en la UI y localstorage con el componente editar
 
