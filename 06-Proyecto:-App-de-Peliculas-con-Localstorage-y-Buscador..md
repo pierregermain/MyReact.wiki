@@ -67,5 +67,6 @@ https://github.com/pierregermain/MyReact/commit/e9d8853ed4fcd5366ad3dcc1a912ac84
 
 ## Actualizar datos en la UI y localstorage con el componente edtitar
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724046#content
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724050#content
 
