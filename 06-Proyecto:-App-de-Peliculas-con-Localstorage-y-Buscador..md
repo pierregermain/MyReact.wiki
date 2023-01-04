@@ -61,12 +61,6 @@ https://github.com/pierregermain/MyReact/commit/07885c9807ff84ff862fcb7b8533be43
 
 # Componente Editar Pelicula
 
-## Creación del componente Editar que obtiene los datos de la peli a ser editada
-
-https://github.com/pierregermain/MyReact/commit/e9d8853ed4fcd5366ad3dcc1a912ac84bf802af2
-
-## Actualizar datos en la UI y localstorage con el componente editar
-
 https://github.com/pierregermain/MyReact/commit/69230eea4769a4e72cc4d73e4ec954cc4ff9ab22
 
 # Componente Buscador
