@@ -48,4 +48,12 @@ https://github.com/pierregermain/MyReact/commit/f695bad5733cd9273ab4013a43475810
 
 ## Obtener Listado desde el local storage instantáneamente
 
+Para ello necesitamos acceder desde el componente Crear al estado del componente Listado (asi al añadir una peli se actualiza el Listado automáticamente).
+
+Lo más fácil es hacer que el estado de Listado se guarde en el componente App.
+
+https://github.com/pierregermain/MyReact/commit/3c39f8919f6acfc4fafbaf4060e1f07afe47c44c
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31707104#content
+
+# Borrado de Pelis
+
