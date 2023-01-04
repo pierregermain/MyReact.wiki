@@ -58,3 +58,5 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
 # Borrado de Pelis
 
 https://github.com/pierregermain/MyReact/commit/07885c9807ff84ff862fcb7b8533be43ecb83e19
+
+# Editar Peli
