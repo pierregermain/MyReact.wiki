@@ -65,4 +65,10 @@ https://github.com/pierregermain/MyReact/commit/69230eea4769a4e72cc4d73e4ec954cc
 
 # Componente Buscador
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724056#content
+## Funcionalidad básica
+
+https://github.com/pierregermain/MyReact/commit/ae5054a5a278aef718a19a931d6e8370b3d5f4ca
+
+## Mensaje no se encuentras resultados
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724058#overview
