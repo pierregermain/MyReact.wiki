@@ -71,4 +71,4 @@ https://github.com/pierregermain/MyReact/commit/ae5054a5a278aef718a19a931d6e8370
 
 ## Mensaje no se encuentras resultados
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31724058#overview
+https://github.com/pierregermain/MyReact/commit/98f6610765b8d9cc2b63ff8e0fa2abd82a6c0a83
