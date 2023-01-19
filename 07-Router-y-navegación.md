@@ -27,10 +27,11 @@ npm install react-router-dom@6
 
 ### Configuración Router y Creación de Rutas
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31763782#overview
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31763782#overview
-
 ## Creación de Rutas
 
  - Páginas https://github.com/pierregermain/MyReact/commit/e9a77e91f94ce6600269bf0c8efb7b5043d097ab
  - Ruta /* https://github.com/pierregermain/MyReact/commit/4ed9d7a9dfc73e2a6c2e4174e967448dfc55645f
+
+## Consideraciones
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31763784#overview
