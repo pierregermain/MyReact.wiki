@@ -32,4 +32,5 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
 
 ## Creación de Rutas
 
-https://github.com/pierregermain/MyReact/commit/e9a77e91f94ce6600269bf0c8efb7b5043d097ab
+ - Páginas https://github.com/pierregermain/MyReact/commit/e9a77e91f94ce6600269bf0c8efb7b5043d097ab
+ - Ruta /* https://github.com/pierregermain/MyReact/commit/4ed9d7a9dfc73e2a6c2e4174e967448dfc55645f
