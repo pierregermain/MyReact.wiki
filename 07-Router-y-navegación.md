@@ -23,4 +23,4 @@ https://github.com/pierregermain/MyReact/commit/8366e0da109e12b6ec610d0e6025486a
 npm install react-router-dom@6
 ```
 
- - Resultado: https://github.com/pierregermain/MyReact/commit/b30e5c545c0d0131e4f8e30bd7547f50ff2fc9df
+ - Resultado: nos actualiza el package.json y lock y nos instala todo en la carpeta node_modules (no está en git al considerarse los binarios del aplicativo). Mas info en el siguiente [commit](https://github.com/pierregermain/MyReact/commit/b30e5c545c0d0131e4f8e30bd7547f50ff2fc9df)
