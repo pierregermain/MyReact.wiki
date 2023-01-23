@@ -63,7 +63,8 @@ https://github.com/pierregermain/MyReact/commit/152a1ffb4427c9c7cb867bcc8f050790
  - La manera cutre de hacerlo: https://github.com/pierregermain/MyReact/commit/e635a612839d6571428a0dd1901b639827f2d121
  - Definir valores por defecto: https://github.com/pierregermain/MyReact/commit/df1e84c62efc98f5693ecb5e083b0d09a8fbbdd8
  - Definir valores por defecto desde la definición: https://github.com/pierregermain/MyReact/commit/70baed23810b67277e4edaa48e26ab50a30d4382
+ - Definir mensajes por defecto en caso de no tener datos algún parámetro: https://github.com/pierregermain/MyReact/commit/c6ac05c5c101352159db3d3b9edfe0143f02756e
 
+# Redirects con el routing hook
 
-
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812692#overview
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812696#overview
