@@ -36,4 +36,12 @@ npm install react-router-dom@6
 
 # Menú Principal
 
+## Navegación clasica no instantánea
+
+https://github.com/pierregermain/MyReact/commit/0614b130af1ffa316b08335091c0c6610f3d1c09
+
+## Navegación tipo SPA
+
+Cambio de anchors por NavLink's : https://github.com/pierregermain/MyReact/commits/main
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31765312#overview
