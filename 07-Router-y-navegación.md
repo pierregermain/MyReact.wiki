@@ -56,4 +56,8 @@ https://github.com/pierregermain/MyReact/commit/5fd96c63c966775612f754aa78054be4
 
 # Parámetros en las URL's
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31765340#overview
+https://github.com/pierregermain/MyReact/commit/152a1ffb4427c9c7cb867bcc8f050790f043dd0b
+
+## Parámetros opcionales
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812692#overview
