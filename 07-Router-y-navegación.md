@@ -75,5 +75,4 @@ https://github.com/pierregermain/MyReact/commit/50696ed27be73f6a1d0baf349f2494b2
 
 # Subrutas
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812702#overview
-
+https://github.com/pierregermain/MyReact/commit/95cb760e78026ee2ab12359236978de34f2d78cd
