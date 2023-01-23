@@ -60,4 +60,8 @@ https://github.com/pierregermain/MyReact/commit/152a1ffb4427c9c7cb867bcc8f050790
 
 ## Parámetros opcionales
 
+La manera cutre de hacerlo: https://github.com/pierregermain/MyReact/commit/e635a612839d6571428a0dd1901b639827f2d121
+
+
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812692#overview
