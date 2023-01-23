@@ -67,4 +67,8 @@ https://github.com/pierregermain/MyReact/commit/152a1ffb4427c9c7cb867bcc8f050790
 
 # Redirects con el routing hook
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812696#overview
+Ejemplo: Rediregir desde /ppg a /persona/pierre/germain https://github.com/pierregermain/MyReact/commit/23df84279ba7d312d6a1607bb4446549a1798ae3
+
+# Hook useNavigate
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812700#overview
