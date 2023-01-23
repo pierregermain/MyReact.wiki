@@ -69,6 +69,11 @@ https://github.com/pierregermain/MyReact/commit/152a1ffb4427c9c7cb867bcc8f050790
 
 Ejemplo: Rediregir desde /ppg a /persona/pierre/germain https://github.com/pierregermain/MyReact/commit/23df84279ba7d312d6a1607bb4446549a1798ae3
 
-# Hook useNavigate
+# Hook useNavigate para redirects
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812700#overview
+https://github.com/pierregermain/MyReact/commit/50696ed27be73f6a1d0baf349f2494b2ab4d6a82
+
+# Subrutas
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31812702#overview
+
