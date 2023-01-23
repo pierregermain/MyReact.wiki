@@ -60,7 +60,9 @@ https://github.com/pierregermain/MyReact/commit/152a1ffb4427c9c7cb867bcc8f050790
 
 ## Parámetros opcionales
 
-La manera cutre de hacerlo: https://github.com/pierregermain/MyReact/commit/e635a612839d6571428a0dd1901b639827f2d121
+ - La manera cutre de hacerlo: https://github.com/pierregermain/MyReact/commit/e635a612839d6571428a0dd1901b639827f2d121
+ - Definir valores por defecto: https://github.com/pierregermain/MyReact/commit/df1e84c62efc98f5693ecb5e083b0d09a8fbbdd8
+ - Definir valores por defecto desde la definición: https://github.com/pierregermain/MyReact/commit/70baed23810b67277e4edaa48e26ab50a30d4382
 
 
 
