@@ -48,12 +48,12 @@ Cambio de anchors por NavLink's : https://github.com/pierregermain/MyReact/commi
 
  - Uso de NavLink https://github.com/pierregermain/MyReact/commit/0d11c0ce78ad0b1a0290bf08b1c848a6aad90b36
 
-## Crear Página de Error
+# Crear Página de Error 404
 
 Uso de Link (Igual que NavLink pero para links que no sean de navegación): 
 
 https://github.com/pierregermain/MyReact/commit/5fd96c63c966775612f754aa78054be4d0689c2c
 
-## Parámetros en las URL's
+# Parámetros en las URL's
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/31765340#overview
