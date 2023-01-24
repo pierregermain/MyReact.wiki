@@ -3,13 +3,9 @@
 
 ## Creación proyecto
 
- - Creación proyecto
+ - [Creación proyecto](https://github.com/pierregermain/MyReact/commit/c0a71bfd98e33cbcb07dc29faa6fa1e23a6def6d)
 
-https://github.com/pierregermain/MyReact/commit/c0a71bfd98e33cbcb07dc29faa6fa1e23a6def6d
-
- - Borrar ficheros no necesarios
-
-https://github.com/pierregermain/MyReact/commit/8366e0da109e12b6ec610d0e6025486a643e9f96
+ - [Borrar ficheros no necesarios](https://github.com/pierregermain/MyReact/commit/8366e0da109e12b6ec610d0e6025486a643e9f96)
 
 ## Instalación React Router
 
@@ -29,10 +25,9 @@ npm install react-router-dom@6
 
 ## Creación de Rutas
 
- - Páginas https://github.com/pierregermain/MyReact/commit/e9a77e91f94ce6600269bf0c8efb7b5043d097ab
- - Ruta /* https://github.com/pierregermain/MyReact/commit/4ed9d7a9dfc73e2a6c2e4174e967448dfc55645f
-
- - Creación del Layout básico : https://github.com/pierregermain/MyReact/commit/98d471575964980cba7c592a145b3dc02057a828
+ - [Páginas](https://github.com/pierregermain/MyReact/commit/e9a77e91f94ce6600269bf0c8efb7b5043d097ab) 
+ - [ Ruta /* ](https://github.com/pierregermain/MyReact/commit/4ed9d7a9dfc73e2a6c2e4174e967448dfc55645f)
+ - [Creación del Layout básico](https://github.com/pierregermain/MyReact/commit/98d471575964980cba7c592a145b3dc02057a828)
 
 # Menú Principal
 
