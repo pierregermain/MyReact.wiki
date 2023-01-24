@@ -1,2 +1,1 @@
-2:26
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32008070#overview
+ - Init proyecto: https://github.com/pierregermain/MyReact/commit/77f4c64baed78d5fc44c19a19d5c8074de19cea5
