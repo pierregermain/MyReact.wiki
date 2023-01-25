@@ -13,6 +13,10 @@
 ## Contenido
  - [Creación de contenido estático y darle estilo](https://github.com/pierregermain/MyReact/commit/d770c9a21910e84b5ab4cc00f8566e735c86f37a)
 
-## Proyectos 
+## Proyectos / Portfolio
+
+ - [Creación del JSON y obtenerlo en nuestro Portfolio](https://github.com/pierregermain/MyReact/commit/d638a27ca376da598c5d4409cc04782a06bd395e)
+ - [Devolver los datos usando () sin return](https://github.com/pierregermain/MyReact/commit/6a3f0914f99fd1104ab38621c4cfe85469f15871)
+ - [Devolver los datos usando {} con return](https://github.com/pierregermain/MyReact/commit/e306130bbc3d71b6430d2fd4c23f72fe90288c62)
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32036656#overview
