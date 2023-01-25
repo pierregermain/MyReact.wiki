@@ -9,3 +9,10 @@
  - [Creación de Barra de navegación en el Header](https://github.com/pierregermain/MyReact/commit/29e344812f276ce00552ef7ca2c432f791317477)
  - [Creación Footer](https://github.com/pierregermain/MyReact/commit/8fa513b1045c3d9e207b246e8388d2c5ec2c5494)
  - [Dejar marcado cada enlace en el Menú al ir a una página](https://github.com/pierregermain/MyReact/commit/ab850d5157223af62a08a774c331cd47db4c80bd)
+
+## Contenido
+ - Creación de contenido estático y darle estilo
+
+## Proyectos 
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32036656#overview
