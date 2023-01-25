@@ -11,7 +11,7 @@
  - [Dejar marcado cada enlace en el Menú al ir a una página](https://github.com/pierregermain/MyReact/commit/ab850d5157223af62a08a774c331cd47db4c80bd)
 
 ## Contenido
- - Creación de contenido estático y darle estilo
+ - [Creación de contenido estático y darle estilo](https://github.com/pierregermain/MyReact/commit/d770c9a21910e84b5ab4cc00f8566e735c86f37a)
 
 ## Proyectos 
 
