@@ -20,8 +20,4 @@
  - [Devolver los datos usando {} con return](https://github.com/pierregermain/MyReact/commit/e306130bbc3d71b6430d2fd4c23f72fe90288c62)
  - [Devolver la key de cada elemento](https://github.com/pierregermain/MyReact/commit/9839e3467e8bced447857998d1752200579a14b4)
  - [Añadir página de error 404 y añadir link ficticio por ahora de cada proyecto](https://github.com/pierregermain/MyReact/commit/89c1ba2e297bb80ed88db295245b15b1d7354b92)
-
-## Mostrando Imágenes
-
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32132480#overview
-
+ - [Mostrando Imágenes](https://github.com/pierregermain/MyReact/commit/613363be138336a80aa20b7137a231bfb6a167e1)
