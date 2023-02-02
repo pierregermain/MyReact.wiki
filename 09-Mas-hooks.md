@@ -9,5 +9,7 @@ El hook useRef hace básicamente referencia a un elemento del DOM, siempre tendr
 
 # Hook useMemo
 
+Memoriza el resultado impreso de un componente. Con este hook no se vuelve a llamar al componente al no ser que se haya modificado.
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32266546#overview
 
