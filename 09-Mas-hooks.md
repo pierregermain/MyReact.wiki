@@ -7,5 +7,7 @@ El hook useRef hace básicamente referencia a un elemento del DOM, siempre tendr
  - [Uso de useRef en un Formulario](https://github.com/pierregermain/MyReact/commit/4a7923f4bed0f56348f6d8ab7d27dbfcfe233b61)
  - [Acceso a variable en un timeout con useRef vs. sin useRef](https://github.com/pierregermain/MyReact/commit/84d646bd2c482b479489ca22eff0696c11a6033a)
 
+# Hook useMemo
 
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32266546#overview
 
