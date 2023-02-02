@@ -7,16 +7,16 @@ El hook useRef hace básicamente referencia a un elemento del DOM, siempre tendr
  - [Uso de useRef en un Formulario](https://github.com/pierregermain/MyReact/commit/4a7923f4bed0f56348f6d8ab7d27dbfcfe233b61)
  - [Acceso a variable en un timeout con useRef vs. sin useRef](https://github.com/pierregermain/MyReact/commit/84d646bd2c482b479489ca22eff0696c11a6033a)
 
-# Hook useMemo
+# La función memo y el Hook useMemo
 
 Memoriza el resultado impreso de un componente. Con este hook no se vuelve a llamar al componente al no ser que se haya modificado.
  
-## Uso de React.memo
+## Uso de la función React.memo
 
  - [Añadir ejemplo listado de empleados sin useMemo](https://github.com/pierregermain/MyReact/commit/088399cd3c75a08d7b8efe9bc3040cc7003207cc)
  - [Uso de useMemo en listado de empleados](https://github.com/pierregermain/MyReact/commit/aad806c5f6b742b30cae4ecd70c7ce2e7c19d798)
 
-## Uso de React.memo con Ajax
+## Uso de la función React.memo con Ajax
 
 El listado de empleados lo vamos a tomar desde https://reqres.in/api/users?page=2
 
@@ -27,7 +27,7 @@ Los commits interesantes de esta parte son:
 
 Nota: los console.log deberían ir metidos dentro de un useEffect para que no se ejecuten tantas veces.
 
-# Hook useMemo
+# Uso del Hook useMemo
 
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32299070#overview
