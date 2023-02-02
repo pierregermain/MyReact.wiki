@@ -14,5 +14,11 @@ Memoriza el resultado impreso de un componente. Con este hook no se vuelve a lla
  - [Añadir ejemplo listado de empleados sin useMemo](https://github.com/pierregermain/MyReact/commit/088399cd3c75a08d7b8efe9bc3040cc7003207cc)
  - [Uso de useMemo en listado de empleados](https://github.com/pierregermain/MyReact/commit/aad806c5f6b742b30cae4ecd70c7ce2e7c19d798)
 
+## Uso de useMemo con Ajax
+
+El listado de empleados lo vamos a tomar desde https://reqres.in/api/users?page=2
+
+
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32266546#overview
 
