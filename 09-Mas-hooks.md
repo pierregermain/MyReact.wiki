@@ -12,6 +12,7 @@ El hook useRef hace básicamente referencia a un elemento del DOM, siempre tendr
 Memoriza el resultado impreso de un componente. Con este hook no se vuelve a llamar al componente al no ser que se haya modificado.
  
  - [Añadir ejemplo listado de empleados sin useMemo](https://github.com/pierregermain/MyReact/commit/088399cd3c75a08d7b8efe9bc3040cc7003207cc)
+ - [Uso de useMemo en listado de empleados](https://github.com/pierregermain/MyReact/commit/aad806c5f6b742b30cae4ecd70c7ce2e7c19d798)
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32266546#overview
 
