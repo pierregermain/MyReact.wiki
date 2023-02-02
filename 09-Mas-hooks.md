@@ -19,7 +19,7 @@ Memoriza el resultado impreso de un componente. Con este hook no se vuelve a lla
 El listado de empleados lo vamos a tomar desde https://reqres.in/api/users?page=2
 
  - [Primer ejemplo de useMemo simple](https://github.com/pierregermain/MyReact/commit/aad806c5f6b742b30cae4ecd70c7ce2e7c19d798)
- - Uso de useMemo con call a Ajax
+ - [Uso de useMemo con call a Ajax](https://github.com/pierregermain/MyReact/commit/34a38c5abb3c45eb3d53ac9d95aeb48c732c18f9)
 
 
 
