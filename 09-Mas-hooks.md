@@ -21,6 +21,6 @@ El listado de empleados lo vamos a tomar desde https://reqres.in/api/users?page=
  - [Primer ejemplo de useMemo simple](https://github.com/pierregermain/MyReact/commit/aad806c5f6b742b30cae4ecd70c7ce2e7c19d798)
  - [Uso de useMemo con call a Ajax](https://github.com/pierregermain/MyReact/commit/34a38c5abb3c45eb3d53ac9d95aeb48c732c18f9)
 
-
+Nota: los console.log deberían ir metidos dentro de un useEffect para que no se ejecuten tantas veces.
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32299068#overview
