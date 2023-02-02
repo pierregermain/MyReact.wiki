@@ -27,7 +27,10 @@ Los commits interesantes de esta parte son:
 
 Nota: los console.log deberían ir metidos dentro de un useEffect para que no se ejecuten tantas veces.
 
-# Uso del Hook useMemo
+# Uso del Hook useMemo en una TODO List
+
+ - [TODO List, función add tarea](https://github.com/pierregermain/MyReact/commit/1040e0526cc75a1ddfc47ab2e1a924b53083ad0b)
+ - [TODO List, función borrar tarea](https://github.com/pierregermain/MyReact/commit/70c37903d5f8ea67788478ef6200854687f87858)
 
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32299070#overview
