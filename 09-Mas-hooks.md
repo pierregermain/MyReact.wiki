@@ -50,6 +50,6 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
 # Hook useReducer
  - Es un hook menos usado que el useState
  - [Estructura general de useReducer](https://github.com/pierregermain/MyReact/commit/5a35d01d66d79ccfb2058210dcaa1c5f7b553bf9)
- - Uso de useReducer
+ - [Uso de useReducer para añadir elementos al juegos localstorage](https://github.com/pierregermain/MyReact/commit/9e711e8e23f6d043ea54c0fd599e28e7efec5450)
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32578322#overview
