@@ -45,5 +45,6 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
 
  - [Añadir console.log's en useEffect y useLayoutEffect](https://github.com/pierregermain/MyReact/commit/f0647ba8320d20784fbf471b45afed3299f93bf4). Primero se ejecuta el useLayoutEffect y después (cuando ya se ha renderizado el DOM) el useEffect. 
  - Añadir texto desde los hooks. El de [useEffect prevalece](https://github.com/pierregermain/MyReact/commit/f1fa26642b0ccfc2a81efbe3de36cf6c27296445).
+ - [Mover caja con useEffect y useLayoutEffect](https://github.com/pierregermain/MyReact/commit/d82c54d528ae4ecc8f80ba04fa51f6551bc98730)
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32547492#overview
