@@ -33,6 +33,7 @@ Nota: los console.log deberían ir metidos dentro de un useEffect para que no se
  - [TODO List, función borrar tarea](https://github.com/pierregermain/MyReact/commit/70c37903d5f8ea67788478ef6200854687f87858)
  - Guardar tarea pesada en un hook useMemo:
     - [Creación de una tarea pesada](https://github.com/pierregermain/MyReact/commit/6a743bf30810958807922a52a18438f6a9deab5e)
+    - [Uso de useMemo para una tarea pesada](https://github.com/pierregermain/MyReact/commit/8b90615773ece40de15d68e7960360ce739d5797)
 
 # Añadir Tabs
 
