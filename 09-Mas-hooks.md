@@ -44,5 +44,6 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
 # Hook useEffect vs useLayoutEffect
 
  - Añadir console.log's en useEffect y useLayoutEffect. Primero se ejecuta el useLayoutEffect y después (cuando ya se ha renderizado el DOM) el useEffect. Con el useLayoutEffect todavía podemos hacer cosillas al DOM, con el useEffect es más complicado. Siempre es recomendable usar el useEffect en vez del useLayoutEffect. [Commit relacionado](https://github.com/pierregermain/MyReact/commit/f0647ba8320d20784fbf471b45afed3299f93bf4).
+ - Añadir texto desde los hooks. El de [useEffect prevalece](https://github.com/pierregermain/MyReact/commit/f1fa26642b0ccfc2a81efbe3de36cf6c27296445).
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32547492#overview
