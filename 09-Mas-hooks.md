@@ -34,5 +34,10 @@ Nota: los console.log deberían ir metidos dentro de un useEffect para que no se
  - Guardar tarea pesada en un hook useMemo:
     - [Creación de una tarea pesada](https://github.com/pierregermain/MyReact/commit/6a743bf30810958807922a52a18438f6a9deab5e)
 
+# Añadir Tabs
+
+https://github.com/pierregermain/MyReact/commit/f9dd2900ddd28d120e385a5bed9393e9579c9504
+
+
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32319454#overview
