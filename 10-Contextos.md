@@ -9,5 +9,7 @@ Sirve para compartir información entre componentes
 - [Uso del provider](https://github.com/pierregermain/MyReact/commit/c68f951e3f61379e732a058e2fad5c7ee556ba72)
 - [Uso de información del contexto ](https://github.com/pierregermain/MyReact/commit/6b03df7cf4cb5613542d89c72eccb6d0e6e550c3)
 
+ - [Otro ejemplo con useState de usuario y setUsuario](https://github.com/pierregermain/MyReact/commit/a1587cfe5fcddb242164bb3e19138dca2a6b58c7)
+
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32655734#questions
