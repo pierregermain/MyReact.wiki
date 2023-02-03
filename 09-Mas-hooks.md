@@ -52,5 +52,6 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
  - [Estructura general de useReducer](https://github.com/pierregermain/MyReact/commit/5a35d01d66d79ccfb2058210dcaa1c5f7b553bf9)
  - [Uso de useReducer para añadir elementos al juegos localstorage](https://github.com/pierregermain/MyReact/commit/9e711e8e23f6d043ea54c0fd599e28e7efec5450)
  - Obtener [lista](https://github.com/pierregermain/MyReact/commit/6d00ff9ed36f1abbe9f7da6a344b0cbee37293c1) de juegos.
+ - Añadir funcionalidad de [borrar](https://github.com/pierregermain/MyReact/commit/a36d2b32de37ee1363ea15e2d86d84f34b4b0d47) usando el useReducer.
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32578322#overview
