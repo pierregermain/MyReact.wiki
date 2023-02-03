@@ -38,3 +38,4 @@ Nota: los console.log deberían ir metidos dentro de un useEffect para que no se
 Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit/f9dd2900ddd28d120e385a5bed9393e9579c9504) donde uso Tabs para mostrar el componente Tareas y Gestion en cada tab:
 
 # Hook useCallback
+ - [Ejemplo de mensaje que se muestra cada vez que se actualiza el componente](https://github.com/pierregermain/MyReact/commit/34ca24464ab3da3e95b3209a56ba639d7395164c)
