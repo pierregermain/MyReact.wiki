@@ -48,3 +48,5 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
  - [Mover caja con useEffect y useLayoutEffect](https://github.com/pierregermain/MyReact/commit/d82c54d528ae4ecc8f80ba04fa51f6551bc98730). Si ves que hay parpadeos, meterlo en el useLayoutEffect!
 
 # Hook useReducer
+ - Es un hook menos usado que el useState
+ - [Estructura general de useReducer](https://github.com/pierregermain/MyReact/commit/5a35d01d66d79ccfb2058210dcaa1c5f7b553bf9)
