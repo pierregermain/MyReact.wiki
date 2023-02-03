@@ -40,3 +40,6 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
 # Hook useCallback
  - [Ejemplo de mensaje que se muestra cada vez que se actualiza el componente](https://github.com/pierregermain/MyReact/commit/34ca24464ab3da3e95b3209a56ba639d7395164c)
  - Uso de useCallback para que una función sólo se ejecute cuando ha [cambiado una variable](https://github.com/pierregermain/MyReact/commit/ea1c716d57871b8aa733493e0c732c5cf3347da5) y luego metiendo el mismo mensaje en el [useEffect](https://github.com/pierregermain/MyReact/commit/0c010f82579cca7aeb7e1602bd5c3cbc9b747235)
+
+# Hook useEffect vs useLayoutEffect
+
