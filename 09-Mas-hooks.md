@@ -35,7 +35,7 @@ Nota: los console.log deberían ir metidos dentro de un useEffect para que no se
     - [Creación de una tarea pesada](https://github.com/pierregermain/MyReact/commit/6a743bf30810958807922a52a18438f6a9deab5e)
     - [Uso de useMemo para una tarea pesada](https://github.com/pierregermain/MyReact/commit/8b90615773ece40de15d68e7960360ce739d5797)
 
-Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit/f9dd2900ddd28d120e385a5bed9393e9579c9504) donde uso Tabs para mostrar el componente Tareas y Gestion en cada tab:
+Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit/f9dd2900ddd28d120e385a5bed9393e9579c9504) donde uso Tabs para mostrar el componente Tareas y Gestion en cada tab
 
 # Hook useCallback
  - [Ejemplo de mensaje que se muestra cada vez que se actualiza el componente](https://github.com/pierregermain/MyReact/commit/34ca24464ab3da3e95b3209a56ba639d7395164c)
@@ -45,6 +45,6 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
 
  - [Añadir console.log's en useEffect y useLayoutEffect](https://github.com/pierregermain/MyReact/commit/f0647ba8320d20784fbf471b45afed3299f93bf4). Primero se ejecuta el useLayoutEffect y después (cuando ya se ha renderizado el DOM) el useEffect. 
  - Añadir texto desde los hooks. El de [useEffect prevalece](https://github.com/pierregermain/MyReact/commit/f1fa26642b0ccfc2a81efbe3de36cf6c27296445).
- - [Mover caja con useEffect y useLayoutEffect](https://github.com/pierregermain/MyReact/commit/d82c54d528ae4ecc8f80ba04fa51f6551bc98730)
+ - [Mover caja con useEffect y useLayoutEffect](https://github.com/pierregermain/MyReact/commit/d82c54d528ae4ecc8f80ba04fa51f6551bc98730). Si ves que hay parpadeos, meterlo en el useLayoutEffect!
 
 # Hook useReducer
