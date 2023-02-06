@@ -13,7 +13,7 @@
 |   | Velocidad  |
 |   | Esquema libre  |
 
-Ejemplo SQL
+## Ejemplo SQL
 
 Tenemos:
 
@@ -25,6 +25,13 @@ Tenemos:
 Select name, email
 FROM users
 ```
+
+## Ejemplo Mongo DB
+
+|  | Campo | Campo |
+|---|---|---|
+|Documento|Datos Doc.|Datos Doc.|
+|Documento|Datos Doc.|Datos Doc.|
 
 
 
