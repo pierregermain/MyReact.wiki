@@ -15,6 +15,7 @@
 
  - Obtener datos de usario usando [await fetch](https://github.com/pierregermain/MyReact/commit/12541836675fdaee0b0fe9b6633541168ea68971)
  - Crear el [mensaje cargando](https://github.com/pierregermain/MyReact/commit/1d793323f3b6cd9924d2e9582c3a6de5885b1f09).
+ - Crear el hook useAsync
 
 async
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32779546#reviews
