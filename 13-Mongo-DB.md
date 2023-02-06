@@ -13,10 +13,19 @@
 |   | Velocidad  |
 |   | Esquema libre  |
 
-| Esquema  |
-|---|---|
-| Relacional  | No Relacional  |
-| Tablas  | JS  |
+Ejemplo SQL
+
+Tenemos:
+
+| Tabla | Columna | Columna |
+|---|---|---|
+|Fila|Registro|Registro|
+|Fila|Registro|Registro|
+```
+Select name, email
+FROM users
+```
+
 
 
 
