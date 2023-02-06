@@ -8,3 +8,4 @@
 
  - [Creación del Form](https://github.com/pierregermain/MyReact/commit/886146069a5f8da07571b130eab88c32fd5421c1) y mostar datos
  - Función para [serializar datos ](https://github.com/pierregermain/MyReact/commit/1e80910b96b1245ccc17306e40b61b1d1eb2555e)de un Formulario.
+ - Añadir onChange en cada campo
