@@ -13,8 +13,7 @@
 
 # Probando async de obtener datos de un usuario
 
-https://reqres.in/api/users/2
-
+ - Obtener datos de usario usando [await fetch](https://github.com/pierregermain/MyReact/commit/12541836675fdaee0b0fe9b6633541168ea68971)
 
 async
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32779546#reviews
