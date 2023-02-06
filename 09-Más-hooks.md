@@ -54,3 +54,9 @@ Resultado final en este [commit](https://github.com/pierregermain/MyReact/commit
  - Obtener [lista](https://github.com/pierregermain/MyReact/commit/6d00ff9ed36f1abbe9f7da6a344b0cbee37293c1) de juegos.
  - Añadir funcionalidad de [borrar](https://github.com/pierregermain/MyReact/commit/a36d2b32de37ee1363ea15e2d86d84f34b4b0d47) usando el useReducer.
  - Añadir funcionalidad de [editar](https://github.com/pierregermain/MyReact/commit/2038645256e2ef8ecf669e755a7395f7ced61c76) usando el useReducer.
+
+# Hook useId
+
+Sirve para crear un ID único para toda mi App.
+
+ - Ejemplo de uso simpel con [useId](https://github.com/pierregermain/MyReact/commit/27cff1382c7fa6f0cbca5fbddeb31bf8261b37c1#diff-03983d11986883f86a8c2baa3163b500f5da5952cabb1da8aae5821a44466691)
