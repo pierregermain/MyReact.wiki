@@ -39,6 +39,10 @@ Documento JSON:
 {
   nombre: 'Pierre',
   email: 'example@example.com'
+},
+{
+  nombre: 'Kurt',
+  email: 'example@example.com'
 }
 ```
 
