@@ -51,6 +51,24 @@ Documento JSON:
 
 Ir a [mongodb.com](https://www.mongodb.com/) y buscar *Community Server* > MongoDB locally
 
+Deberías instalar en el caso de linux siguiente estos pasos: https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
+
+Una vez instalado, comandos a ser usados:
+
+```
+
+sudo systemctl start mongod
+sudo systemctl status mongod
+sudo systemctl stop mongod
+sudo systemctl restart mongod
+
+```
+
+```
+mongosh
+```
+
+
 
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32942310#overview
