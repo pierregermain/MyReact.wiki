@@ -40,9 +40,10 @@ Documento JSON:
   nombre: 'Pierre',
   email: 'example@example.com'
 },
+// Documento 2 (en SQL era una Fila)
 {
-  nombre: 'Kurt',
-  email: 'example@example.com'
+  campo: datos,
+  campo 2: datos
 }
 ```
 
