@@ -30,8 +30,8 @@ FROM users
 
 |  | Campo | Campo |
 |---|---|---|
-|Documento|Datos Doc.|Datos Doc.|
-|Documento|Datos Doc.|Datos Doc.|
+|Documento|Datos del doc.|Datos del doc.|
+|Documento|Datos del doc.|Datos del doc.|
 
 
 Documento JSON:
@@ -42,8 +42,8 @@ Documento JSON:
 },
 // Documento 2 (en SQL era una Fila)
 {
-  campo: datos,
-  campo 2: datos
+  campo: datos del doc.,
+  campo 2: datos del doc.
 }
 ```
 
