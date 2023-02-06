@@ -11,9 +11,10 @@
  - Añadir [onChange](https://github.com/pierregermain/MyReact/commit/5fe4f5e01be7644df53f85a803bdf7b560a8a912) en cada campo
  - Añadir hook personal [useForm](https://github.com/pierregermain/MyReact/commit/6ce996ebc9797ef5327514a758ba3e900db5514f).
 
-# Probando async de obtener datos de un usuario
+# Hook para peticiones async
 
  - Obtener datos de usario usando [await fetch](https://github.com/pierregermain/MyReact/commit/12541836675fdaee0b0fe9b6633541168ea68971)
+ - Crear el [mensaje cargando](https://github.com/pierregermain/MyReact/commit/1d793323f3b6cd9924d2e9582c3a6de5885b1f09).
 
 async
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32779546#reviews
