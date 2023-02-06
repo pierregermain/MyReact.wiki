@@ -49,6 +49,8 @@ Documento JSON:
 
 # Instalación de Mongo DB
 
+Ir a [mongodb.com](https://www.mongodb.com/) y buscar *Community Server* > MongoDB locally
+
 
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32942310#overview
