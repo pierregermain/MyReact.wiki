@@ -89,8 +89,9 @@ Comandos interesantes dentro de mongosh
 ```
 > use videjuegos
 ```
-### Insertar dato
+### Insertar datos
 
+Insertar datos en la collection ps4
 ```
 db.ps4.insertOne({titulo:"The Last of US Part 2" ,genero:"Aventuras", anio:2020});
 ```
