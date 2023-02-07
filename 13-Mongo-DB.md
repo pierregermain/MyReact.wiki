@@ -101,6 +101,7 @@ db.ps4.insertOne({titulo:"The Last of US Part 2" ,genero:"Aventuras", anio:2020}
 ```
 videjuegos> show collections;
 ps4
+
 videjuegos> db.ps4.find();
 [
   {
@@ -110,6 +111,17 @@ videjuegos> db.ps4.find();
     anio: 2020
   }
 ]
+
+videjuegos> db.ps4.find({anio:2020});
+[
+  {
+    _id: ObjectId("63e2160c66c885530e1845c7"),
+    titulo: 'The Last of US Part 2',
+    genero: 'Aventuras',
+    anio: 2020
+  }
+]
+
 ```
 
 
