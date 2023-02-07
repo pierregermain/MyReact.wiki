@@ -124,7 +124,18 @@ videjuegos> db.ps4.find({anio:2020});
 
 ```
 
+### Borrar dato en una collection
 
+```
+videojuegos> db.ps4.deleteOne({anio:2020});
+{ acknowledged: true, deletedCount: 1 }
+
+---
+
+videojuegos> db.ps4.deleteMany({anio:2020});
+{ acknowledged: true, deletedCount: 3 }
+
+```
 
 
 min 5
