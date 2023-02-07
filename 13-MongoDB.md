@@ -1,5 +1,3 @@
-# MongoDB
-
 ![image](https://user-images.githubusercontent.com/6091588/217228858-b530762b-747c-4c55-83c6-6228e9b4e148.png)
 
 
