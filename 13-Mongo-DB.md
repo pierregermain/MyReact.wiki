@@ -49,7 +49,7 @@ Documento JSON:
 
 # Instalación de Mongo DB
 
-Ir a [mongodb.com](https://www.mongodb.com/) y buscar *Community Server* > MongoDB locally
+Ir a [mongodb.com](https://www.mongodb.com/) y buscar > Products > *Community Server* > MongoDB locally
 
 Deberías instalar en el caso de linux siguiente estos pasos: https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
 
@@ -140,5 +140,7 @@ videojuegos> db.ps4.deleteMany({anio:2020});
 { acknowledged: true, deletedCount: 3 }
 
 ```
-# Uso de Mongodb con la UI
+# Uso de Mongodb GUI (Compass)
+
+Ir a [mongodb.com](https://www.mongodb.com/) y buscar > Products > Tools > Compass 
 
