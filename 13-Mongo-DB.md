@@ -102,6 +102,8 @@ db.ps4.insertOne({titulo:"The Last of US Part 2" ,genero:"Aventuras", anio:2020}
 videjuegos> show collections;
 ps4
 
+---
+
 videjuegos> db.ps4.find();
 [
   {
@@ -111,6 +113,8 @@ videjuegos> db.ps4.find();
     anio: 2020
   }
 ]
+
+---
 
 videjuegos> db.ps4.find({anio:2020});
 [
@@ -136,7 +140,5 @@ videojuegos> db.ps4.deleteMany({anio:2020});
 { acknowledged: true, deletedCount: 3 }
 
 ```
+# Uso de Mongodb con la UI
 
-
-min 5
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/32997542#overview
