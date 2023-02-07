@@ -21,4 +21,28 @@ v18.14.0
 nvm install v18.14.0
 ```
 
+# Creación API RESTful con NodeJS
+
+## Software necesario
+
+ - Tener *Mongodb* corriendo.
+ - Usar *Postman* para hacer las pruebas. Instalarlo con apt.
+
+# Postman
+
+Probamos que funcione:
+
+![image](https://user-images.githubusercontent.com/6091588/217241795-d85a3d0c-ce1a-4d7b-8883-37d0561dde1f.png)
+
+![image](https://user-images.githubusercontent.com/6091588/217241890-4867f613-27db-42fc-bd69-9be95906dbde.png)
+
+Metemos la url https://jsonplaceholder.typicode.com/todos/1 a ser probada
+
+![image](https://user-images.githubusercontent.com/6091588/217242147-16e15d13-0f90-4b30-a5b4-76c421f50221.png)
+
+
+
+
+
+
 
