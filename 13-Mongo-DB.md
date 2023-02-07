@@ -66,7 +66,7 @@ sudo systemctl restart mongod
 
 ```
 
-## Usar mongodb
+## Usar mongodb con mongosh
 
 Conectarse al Shello de mongo:
 
@@ -77,14 +77,39 @@ mongosh
 Comandos interesantes dentro de mongosh
 
 ```
-help
-db.version()
-show dbs;
-use local;
-show collections;
+> help
+> db.version()
+> show dbs;
+> use local;
+> show collections;
 ```
 
-## Creación de una db
+## Creación de una db usando mongosh
+
+```
+> use videjuegos
+```
+### Insertar dato
+
+```
+db.ps4.insertOne({titulo:"The Last of US Part 2" ,genero:"Aventuras", anio:2020});
+```
+
+### Consultar collection
+
+```
+videjuegos> show collections;
+ps4
+videjuegos> db.ps4.find();
+[
+  {
+    _id: ObjectId("63e2160c66c885530e1845c7"),
+    titulo: 'The Last of US Part 2',
+    genero: 'Aventuras',
+    anio: 2020
+  }
+]
+```
 
 
 
