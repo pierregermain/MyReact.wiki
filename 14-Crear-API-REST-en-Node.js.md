@@ -93,8 +93,7 @@ node index.js
 
 # Conexión a la DB desde Node.js
 
-Para ello usamos *mongoose*
+Para ello usamos *mongoose*. Creamos un module llamado connection con su metodo connection y luego desde el index lo importamos y ejecutamos. Para correrlo simplmente ejecutamos npm run start.
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33020356#overview
-
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/b5765d4420c45d1eaaa701122c1dbee457246efa)
 
