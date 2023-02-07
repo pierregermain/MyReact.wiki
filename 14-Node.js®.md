@@ -2,10 +2,11 @@
 
 En linux creo que lo mejor es usar nvm para instalar nodejs.
 
-## Vers versión instalada
+## Ver versión instalada
 
 ```
-nvm list
+$ nvm list
+$ node
 ```
 
 ## Instalar una versión de node
