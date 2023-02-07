@@ -40,6 +40,10 @@ Metemos la url https://jsonplaceholder.typicode.com/todos/1 a ser probada
 
 ![image](https://user-images.githubusercontent.com/6091588/217242147-16e15d13-0f90-4b30-a5b4-76c421f50221.png)
 
+# Crear nuevo poyecto de Node
+
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33018604#questions
 
 
 
