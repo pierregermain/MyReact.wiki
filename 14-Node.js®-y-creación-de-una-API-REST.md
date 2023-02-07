@@ -69,13 +69,26 @@ $ npm install nodemon --save-dev #solo local
 
 # Hello World
 
-para correrlo tenemos dos opciones
+Creamos un console.log en index.js
+
+Para correrlo tenemos dos opciones
+
+## Hello World ejecutando con nodemon
+
+Creamos el script de start y luego ejecutamos 
+
 ```
-node index.js
-npm start
+$ sudo sysctl fs.inotify.max_user_watches=582222 && sudo sysctl -p
+$ npm start
 ```
 
-commit relacionado
+# Hello World ejecutando sin nodemon
+
+```
+node index.js
+```
+
+[commit relacionado](https://github.com/pierregermain/MyReact/commit/a761c2f1fd3bd0ea2c07c19474c1e5ddae31a188)
 
 
 
