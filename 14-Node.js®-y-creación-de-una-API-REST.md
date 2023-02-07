@@ -67,6 +67,16 @@ $ npm install nodemon --save-dev #solo local
 
 [commit relacionado](https://github.com/pierregermain/MyReact/commit/036aa613ae606ed22458926e189b77e3f431e2a2)
 
+# Hello World
+
+para correrlo tenemos dos opciones
+```
+node index.js
+npm start
+```
+
+commit relacionado
+
 
 
 
