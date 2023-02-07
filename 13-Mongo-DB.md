@@ -144,3 +144,8 @@ videojuegos> db.ps4.deleteMany({anio:2020});
 
 Ir a [mongodb.com](https://www.mongodb.com/) y buscar > Products > Tools > Compass 
 
+## Uso de Compass
+
+![image](https://user-images.githubusercontent.com/6091588/217226189-c7a0cf12-cf3b-491f-a20b-624dd33ea68d.png)
+
+
