@@ -66,9 +66,26 @@ sudo systemctl restart mongod
 
 ```
 
+## Usar mongodb
+
+Conectarse al Shello de mongo:
+
 ```
 mongosh
 ```
+
+Comandos interesantes dentro de mongosh
+
+```
+help
+db.version()
+show dbs;
+use local;
+show collections;
+```
+
+## Creación de una db
+
 
 
 
