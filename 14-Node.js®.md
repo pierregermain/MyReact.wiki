@@ -45,6 +45,15 @@ Metemos la url https://jsonplaceholder.typicode.com/todos/1 a ser probada
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33018604#questions
 
+```
+mkdir api-rest-node
+cd api-rest-node
+npm init
+```
+
+Al hacer estos comandos nos crea lo [siguientes ficheros](https://github.com/pierregermain/MyReact/commit/02952f07909234bbc7e9ebd106e8e9e793315398).
+
+
 
 
 
