@@ -59,7 +59,13 @@ Al ejecutar estos comandos nos crea el [fichero package.json](https://github.com
 ```
 $ npm install express --save
 $ npm install mongoose --save
+$ npm install multer --save
+$ npm install validator --save
+$ npm install cors --save
+$ npm install nodemon --save-dev #solo local
 ```
+
+[commit relacionado](https://github.com/pierregermain/MyReact/commit/036aa613ae606ed22458926e189b77e3f431e2a2)
 
 
 
