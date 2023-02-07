@@ -51,7 +51,7 @@ cd api-rest-node
 npm init
 ```
 
-Al hacer estos comandos nos crea lo [siguientes ficheros](https://github.com/pierregermain/MyReact/commit/02952f07909234bbc7e9ebd106e8e9e793315398).
+Al ejecutar estos comandos nos crea el [fichero package.json](https://github.com/pierregermain/MyReact/commit/02952f07909234bbc7e9ebd106e8e9e793315398).
 
 
 
