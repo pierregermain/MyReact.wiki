@@ -93,6 +93,8 @@ node index.js
 
 # Conexión a la DB desde Node.js
 
+Para ello usamos *mongoose*
+
 
 
 
