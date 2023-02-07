@@ -58,6 +58,7 @@ Al ejecutar estos comandos nos crea el [fichero package.json](https://github.com
 
 ```
 $ npm install express --save
+$ npm install mongoose --save
 ```
 
 
