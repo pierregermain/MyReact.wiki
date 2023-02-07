@@ -53,6 +53,8 @@ Ir a [mongodb.com](https://www.mongodb.com/) y buscar *Community Server* > Mongo
 
 Deberías instalar en el caso de linux siguiente estos pasos: https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/
 
+## Ejecutar mongodb
+
 Una vez instalado, comandos a ser usados:
 
 ```
