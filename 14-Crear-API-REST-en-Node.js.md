@@ -96,7 +96,11 @@ node index.js
  - Para hacer la conexión a la db usamos *mongoose*. 
  - Creamos un module llamado *connection* con su método *connection*.
  - Desde el *index.js* importamos el module y ejecutamos *connection*. 
- - Para ejecutarlo simplmente usamos desde la terminal `npm run start`.
+ - Para ejecutarlo simplemente usamos desde la terminal `npm run start`.
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/b5765d4420c45d1eaaa701122c1dbee457246efa)
+
+## Sobre max_user_watches
+
+Nota: Si sale error con nodemon diciendo que no hay suficientes watches activados antes ejecutar `npm run max_user_watches`. Esto ejecuta `sudo sysctl fs.inotify.max_user_watches=582222 && sudo sysctl -p`. Mas info al respecto en este [link](https://code.visualstudio.com/docs/setup/linux#_visual-studio-code-is-unable-to-watch-for-file-changes-in-this-large-workspace-error-enospc)
 
