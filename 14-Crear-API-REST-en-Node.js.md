@@ -110,3 +110,4 @@ Nota: Si sale error con nodemon diciendo que no hay suficientes watches activado
 # Creación del servidor de Node.js
 
  - Usuamos la dependencia **express**.
+ - Creamos servidor nodejs en la ruta http://localhost:3900/probando
