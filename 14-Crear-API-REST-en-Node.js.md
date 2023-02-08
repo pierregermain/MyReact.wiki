@@ -125,3 +125,5 @@ Datos que devuelve curl:
 curl localhost:3900/probando
 {"curso":"Master en React","autor":"Victor"}
 ```
+
+ - Podemos especificar que la devolución es un objeto json [asi](https://github.com/pierregermain/MyReact/commit/6c34d35f2c292205f5d62615a9ed4d4cbc3936cb).
