@@ -192,19 +192,20 @@ En Postman:
 
 
 ## Borrar artículos (delete)
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/0f1164026f184bbe1e4b544bb81246d6a131056d)
 
 
 ![image](https://user-images.githubusercontent.com/6091588/217663250-eb5c4e8d-8d35-4cef-9ecb-71677d9afefe.png)
 
-[Commit relacionado
-](https://github.com/pierregermain/MyReact/commit/0f1164026f184bbe1e4b544bb81246d6a131056d)
+
 
 
 ## Editar artículos (edit)
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/b40af1ed03c5d070fed175e2f45b37eb2ff75df1)
+
 
 ![image](https://user-images.githubusercontent.com/6091588/217662638-870ecda6-65d7-4d10-be3c-86327180cf44.png)
 
-[Commit relacionado](https://github.com/pierregermain/MyReact/commit/b40af1ed03c5d070fed175e2f45b37eb2ff75df1)
 
 
 
