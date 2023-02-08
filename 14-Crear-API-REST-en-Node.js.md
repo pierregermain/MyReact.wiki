@@ -136,3 +136,18 @@ curl localhost:3900/probando
 
 # Crear Modelos usando Mongoose
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/a9717f395bf1cbc23b0a1a6b3b5d8459b909e52b)
+
+# Creando una Ruta de prueba 
+
+Creamos la siguiente Ruta de prueba: http://localhost:3900/api/ruta-de-prueba usando Ruta / Controlador.
+
+Nos devuelve:
+
+```
+{
+    "mensaje": "Hello World"
+}
+```
+
+
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/6b7827911b0668e4c2edc9b4ca98e00acb3d6986)
