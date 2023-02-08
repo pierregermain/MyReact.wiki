@@ -197,6 +197,10 @@ En Postman:
 ![image](https://user-images.githubusercontent.com/6091588/217663078-e4116056-5a6b-462f-9e72-d82c18e84dc1.png)
 
 
+[Commit relacionado
+](https://github.com/pierregermain/MyReact/commit/0f1164026f184bbe1e4b544bb81246d6a131056d)
+
+
 ## Editar artículos (edit)
 
 ![image](https://user-images.githubusercontent.com/6091588/217662638-870ecda6-65d7-4d10-be3c-86327180cf44.png)
