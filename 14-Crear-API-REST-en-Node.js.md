@@ -151,3 +151,15 @@ Nos devuelve:
 
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/6b7827911b0668e4c2edc9b4ca98e00acb3d6986)
+
+## Creando Varias Rutas de prueba
+
+Dejamos un poco limpio el index pasando la ruta de prueba hardcodeada al fichero de rutas y creando un nuevo método en el controlador.
+
+Las rutas disponibles serán
+
+localhost:3900/api/curso
+localhost:3900/api/article
+
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/4e5e7106942cd33b0a94bec5d0910af1402a4693)
+
