@@ -178,7 +178,7 @@ En Postman:
 
 # Crear artículos
 
- - Para validar datos usamos el paquete *validator*
+ - Para validar datos usamos el paquete [*validator*](https://www.npmjs.com/package/validator)
 
 
 
