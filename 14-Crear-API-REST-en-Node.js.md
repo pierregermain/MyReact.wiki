@@ -128,3 +128,8 @@ curl localhost:3900/probando
 
  - Podemos especificar que la devolución es un objeto json [asi](https://github.com/pierregermain/MyReact/commit/6c34d35f2c292205f5d62615a9ed4d4cbc3936cb).
  - Si queremos devolver un array de objetos json lo haríamos [asi](https://github.com/pierregermain/MyReact/commit/f3c32d0ebe8759316b07e8d6c16c028f71c392e0).
+
+## Crear varias rutas
+
+[Commit relacionado
+](https://github.com/pierregermain/MyReact/commit/828955a90110ee55d67fecfe354849d8182802f5)
