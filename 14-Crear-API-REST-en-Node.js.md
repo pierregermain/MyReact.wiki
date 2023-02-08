@@ -163,7 +163,9 @@ localhost:3900/api/article
 
 # Ruta para crear Articulos
 
-ruta: localhost:3900/api/create
+ruta: http://localhost:3900/api/create
+
+[commit relacionado](https://github.com/pierregermain/MyReact/commit/02cda3e494133e105b72e290d50da10b4d9daebf)
 
 Ojo: Las rutas para crear datos son de tipo POST, no GET
 
