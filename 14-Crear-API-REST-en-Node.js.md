@@ -94,8 +94,7 @@ node index.js
 # Conexión a la DB desde Node.js
 
  - Primero debemos tener el demonio mongod corriendo en segundo plano: `sudo systemctl start mongod`
-
- - Para hacer la conexión a la db usamos *mongoose*. 
+ - Para hacer la conexión a la db usamos **mongoose**. 
  - Creamos un module llamado *connection* con su método *connection*.
  - Desde el *index.js* importamos el module y ejecutamos *connection*. 
  - Para ejecutarlo simplemente usamos desde la terminal `npm run start`.
@@ -109,3 +108,5 @@ Nota: Si sale error con nodemon diciendo que no hay suficientes watches activado
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/c317ce9c067bb8ebccd01c4bd44fdd011548cb3b)
 
 # Creación del servidor de Node.js
+
+ - Usuamos la dependencia **express**.
