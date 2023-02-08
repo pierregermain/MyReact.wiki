@@ -175,12 +175,18 @@ En Postman:
 
 ![image](https://user-images.githubusercontent.com/6091588/217511927-935822a9-589e-4048-98be-9608d675bbd8.png)
 
+# CRUD - Create / Read / Update / Delete
 
-# Crear artículos
+## Crear artículos (create)
 
  - Para [validar](https://github.com/pierregermain/MyReact/commit/d265e5daf331d278068d310ca3fa1f68463ddf9a) datos usamos el paquete [*validator*](https://www.npmjs.com/package/validator)
  - Creamos la funcionalidad de crear artículos. [Commit relacionado](https://github.com/pierregermain/MyReact/commit/f3756e84635f55247cfdeb316ee381c92ac87c58)
 
+## Leer artículos (read)
 
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33166696#overview
+
+## Borrar artículos (delete)
+## Editar artículos (edit)
 
 
