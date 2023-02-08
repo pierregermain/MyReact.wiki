@@ -154,12 +154,12 @@ Nos devuelve:
 
 ## Creando Varias Rutas de prueba
 
-Dejamos un poco limpio el index pasando la ruta de prueba hardcodeada al fichero de rutas y creando un nuevo método en el controlador.
+[Limpiamos](https://github.com/pierregermain/MyReact/commit/e17b99a04d279fdf70883e4bb782dfdcddb28630) el index.js pasando la ruta de prueba hardcodeada al fichero de rutas y creando un nuevo método en el controlador en el siguiente [commit](https://github.com/pierregermain/MyReact/commit/4e5e7106942cd33b0a94bec5d0910af1402a4693).
 
 Las rutas disponibles serán
 
 localhost:3900/api/curso
 localhost:3900/api/article
 
-[Commit relacionado](https://github.com/pierregermain/MyReact/commit/4e5e7106942cd33b0a94bec5d0910af1402a4693)
+
 
