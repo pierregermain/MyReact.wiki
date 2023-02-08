@@ -176,6 +176,9 @@ En Postman:
 ![image](https://user-images.githubusercontent.com/6091588/217511927-935822a9-589e-4048-98be-9608d675bbd8.png)
 
 
+# Crear artículos
+
+ - Para validar datos usamos el paquete *validator*
 
 
 
