@@ -206,6 +206,10 @@ En Postman:
 
 ![image](https://user-images.githubusercontent.com/6091588/217662638-870ecda6-65d7-4d10-be3c-86327180cf44.png)
 
+# Crear Helper para validación de datos
+
+[176](https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33185354#overview)
+
 
 
 
