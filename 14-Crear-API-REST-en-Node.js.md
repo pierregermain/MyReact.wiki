@@ -184,6 +184,8 @@ En Postman:
 
 ## Leer artículos (read)
 
+ - Creamos ruta `/api/read` para [listar](https://github.com/pierregermain/MyReact/commit/ea1c0eb75b8a03278894834c4381988317f0f21f) todos los artículos.
+
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33166696#overview
 
 ## Borrar artículos (delete)
