@@ -187,6 +187,7 @@ En Postman:
  - Creamos ruta `/api/read` para [listar](https://github.com/pierregermain/MyReact/commit/ea1c0eb75b8a03278894834c4381988317f0f21f) todos los artículos.
  - Podemos ordener los resultados ([asc](https://github.com/pierregermain/MyReact/commit/1d604661e9dc3a1d433088b20f8f536bdd7bb494) y [desc](https://github.com/pierregermain/MyReact/commit/1e9d8999d67fa700b7ab4a3d70fa2e2404d3ef5a)).
  - Podemos [concatenar](https://github.com/pierregermain/MyReact/commit/2fb3e4bc05abc60ccc51b889eaaa9f9347ff52f1) consultas, y asi [limitar](https://github.com/pierregermain/MyReact/commit/e81dc5cd1e901f3514d7fb9ed55f28dd7f0d84ec) la cantidad de datos devueltos.
+ - Podemos recibir parámetros [opcionales](https://github.com/pierregermain/MyReact/commit/2c70835c0bd8436d2a7e499bfd3718e4915c136f) por la URL.
 
 
 ## Borrar artículos (delete)
