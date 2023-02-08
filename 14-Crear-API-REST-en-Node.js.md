@@ -114,3 +114,14 @@ Nota: Si sale error con nodemon diciendo que no hay suficientes watches activado
  - Usuamos la dependencia **express**.
  - Creamos servidor nodejs en la ruta http://localhost:3900/probando
  - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/0260d0d5449cf7cc704f32b45f1133215c86a7d5)
+
+## Devolver objeto json
+
+ - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/797a85a0f3f668354cc525f022ff93df9bc857cc)
+
+Datos que devuelve curl:
+
+```
+curl localhost:3900/probando
+{"curso":"Master en React","autor":"Victor"}
+```
