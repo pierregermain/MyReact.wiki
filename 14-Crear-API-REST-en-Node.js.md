@@ -109,5 +109,8 @@ Nota: Si sale error con nodemon diciendo que no hay suficientes watches activado
 
 # Creación del servidor de Node.js
 
+## Creación ruta de prueba
+
  - Usuamos la dependencia **express**.
  - Creamos servidor nodejs en la ruta http://localhost:3900/probando
+ - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/0260d0d5449cf7cc704f32b45f1133215c86a7d5)
