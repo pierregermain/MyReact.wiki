@@ -193,7 +193,9 @@ En Postman:
 
 ## Borrar artículos (delete)
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33174892#overview
+
+![image](https://user-images.githubusercontent.com/6091588/217663078-e4116056-5a6b-462f-9e72-d82c18e84dc1.png)
+
 
 ## Editar artículos (edit)
 
