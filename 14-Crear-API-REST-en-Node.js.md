@@ -163,6 +163,18 @@ localhost:3900/api/article
 
 # Ruta para crear Articulos
 
+ruta: localhost:3900/api/create
+
+Ojo: Las rutas para crear datos son de tipo POST, no GET
+
+En Postman:
+
+![image](https://user-images.githubusercontent.com/6091588/217511811-c0e32d55-c7af-4517-8196-19179fce3337.png)
+
+![image](https://user-images.githubusercontent.com/6091588/217511927-935822a9-589e-4048-98be-9608d675bbd8.png)
+
+
+
 
 
 
