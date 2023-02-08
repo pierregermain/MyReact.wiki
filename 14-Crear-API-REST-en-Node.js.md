@@ -194,8 +194,7 @@ En Postman:
 ## Borrar artículos (delete)
 
 
-![image](https://user-images.githubusercontent.com/6091588/217663078-e4116056-5a6b-462f-9e72-d82c18e84dc1.png)
-
+![image](https://user-images.githubusercontent.com/6091588/217663250-eb5c4e8d-8d35-4cef-9ecb-71677d9afefe.png)
 
 [Commit relacionado
 ](https://github.com/pierregermain/MyReact/commit/0f1164026f184bbe1e4b544bb81246d6a131056d)
