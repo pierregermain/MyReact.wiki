@@ -93,6 +93,8 @@ node index.js
 
 # Conexión a la DB desde Node.js
 
+ - Primero debemos tener el demonio mongod corriendo en segundo plano: `sudo systemctl start mongod`
+
  - Para hacer la conexión a la db usamos *mongoose*. 
  - Creamos un module llamado *connection* con su método *connection*.
  - Desde el *index.js* importamos el module y ejecutamos *connection*. 
