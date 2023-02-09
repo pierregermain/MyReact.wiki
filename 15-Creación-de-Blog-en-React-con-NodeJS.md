@@ -10,3 +10,5 @@
 ```
 $ npm create vite@latest
 ```
+
+Esto nos crea los siguientes [ficheros](https://github.com/pierregermain/MyReact/commit/d2971f1949cc739629bb41a668d5c96a2eb05bc8).
