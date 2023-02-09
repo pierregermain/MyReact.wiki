@@ -20,3 +20,9 @@ Esto nos crea los siguientes [ficheros](https://github.com/pierregermain/MyReact
 Nos vamos a [localhost](http://localhost:5173/) 
 
 ![image](https://user-images.githubusercontent.com/6091588/217876191-374dc5ae-2359-4592-ba1e-dc15e96f72c9.png)
+
+# Sobre el MERN Stack y su productividad
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33824512#learning-tools
+
+
