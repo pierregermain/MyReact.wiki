@@ -238,6 +238,9 @@ Resultado:
 
 ## Añadir Ruta para poder visualizar en el navegador una imágen subida
 
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/ad0d181ef0ce063b119c1bc4b29794e4be6e3287)
+
+
 Resultado:
 
 ![image](https://user-images.githubusercontent.com/6091588/217802748-ee441c92-0b0f-42d1-8d51-6d3a59cd4d8d.png)
