@@ -16,3 +16,7 @@ $ npm run dev
 ```
 
 Esto nos crea los siguientes [ficheros](https://github.com/pierregermain/MyReact/commit/d2971f1949cc739629bb41a668d5c96a2eb05bc8).
+
+Nos vamos a [localhost](http://localhost:5173/) 
+
+![image](https://user-images.githubusercontent.com/6091588/217876191-374dc5ae-2359-4592-ba1e-dc15e96f72c9.png)
