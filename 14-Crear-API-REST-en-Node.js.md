@@ -222,8 +222,11 @@ y node nos devuelve lo siguiente
 
 ![image](https://user-images.githubusercontent.com/6091588/217787552-44fee20f-1dcb-4496-bac6-e2bd443501b5.png)
 
-A su vez la imágen queda subida al siguiente directorio
+A su vez la imágen queda subida al siguiente directorio  
+
 ![image](https://user-images.githubusercontent.com/6091588/217787772-6983e4e6-c89b-4a63-84c8-7176c31a95bd.png)
+
+Luego [validamos](https://github.com/pierregermain/MyReact/commit/11a432e93de7f8d4bde63937af3021c67e40f8a2) que el fichero subido sea correcto.
 
 
 
