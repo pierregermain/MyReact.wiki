@@ -222,6 +222,10 @@ y node nos devuelve lo siguiente
 
 ![image](https://user-images.githubusercontent.com/6091588/217787552-44fee20f-1dcb-4496-bac6-e2bd443501b5.png)
 
+A su vez la imágen queda subida al siguiente directorio
+![image](https://user-images.githubusercontent.com/6091588/217787772-6983e4e6-c89b-4a63-84c8-7176c31a95bd.png)
+
+
 
 
 
