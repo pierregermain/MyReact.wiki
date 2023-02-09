@@ -212,6 +212,13 @@ En Postman:
 
 # Trabajo con imágenes
 
+ - Para trabajar con imágenes usamos la librería middleware [multer](https://www.npmjs.com/package/multer)
+ - Primero creamos la ruta sin multer
+ - Luego configuramos nuestro controlador y nuesta ruta para usar multer y hacemos una prueba para ver si llega una imágen usando cómo key file0 de tipo file en postman:
+
+![image](https://user-images.githubusercontent.com/6091588/217786842-f64d4e0f-333e-4384-ad81-63e9a98613b8.png)
+
+
 
 
 
