@@ -236,6 +236,10 @@ Resultado:
 
 ![image](https://user-images.githubusercontent.com/6091588/217799254-38137bef-a2c5-4ebb-8ea7-b93f9c008e7c.png)
 
+## Añadir Ruta para poder visualizar en el navegador una imágen subida
+
+
+
 
 
 
