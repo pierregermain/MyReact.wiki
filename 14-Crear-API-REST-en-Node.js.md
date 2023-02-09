@@ -31,7 +31,7 @@
 - [Buscador de Articulos](#buscador-de-articulos)
 
 
-# Instalación
+# Instalación de Node.js
 
 En linux creo que lo mejor es usar nvm para instalar nodejs.
 
@@ -73,7 +73,7 @@ Metemos la url https://jsonplaceholder.typicode.com/todos/1 a ser probada
 
 ![image](https://user-images.githubusercontent.com/6091588/217242147-16e15d13-0f90-4b30-a5b4-76c421f50221.png)
 
-# Crear nuevo poyecto de Node
+## Crear nuevo poyecto de Node
 
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33018604#questions
@@ -87,7 +87,7 @@ $ npm init
 Al ejecutar estos comandos nos crea el [fichero package.json](https://github.com/pierregermain/MyReact/commit/02952f07909234bbc7e9ebd106e8e9e793315398).
 
 
-# Instalación dependencias para hacer la API REST
+## Instalación dependencias para hacer la API REST
 
 ```
 $ npm install express --save
@@ -100,7 +100,7 @@ $ npm install nodemon --save-dev #solo local
 
 [commit relacionado](https://github.com/pierregermain/MyReact/commit/036aa613ae606ed22458926e189b77e3f431e2a2)
 
-# Hello World
+## Crear el primer Hello World
 
 [commit relacionado](https://github.com/pierregermain/MyReact/commit/a761c2f1fd3bd0ea2c07c19474c1e5ddae31a188)
 
@@ -109,7 +109,7 @@ Creamos un console.log en index.js
 
 Para correrlo tenemos dos opciones
 
-## Hello World ejecutando con nodemon
+### Hello World ejecutando con nodemon
 
 Creamos el script de start y luego ejecutamos 
 
@@ -118,13 +118,13 @@ $ npm run enable # Para poder usar nodemon en linux
 $ npm run start # Ejecuta nodemon
 ```
 
-## Hello World ejecutando sin nodemon
+### Hello World ejecutando sin nodemon
 
 ```
 node index.js
 ```
 
-# Conexión a la DB desde Node.js
+## Conexión a la DB desde Node.js
 
  - Primero debemos tener el demonio mongod corriendo en segundo plano: `sudo systemctl start mongod`
  - Para hacer la conexión a la db usamos **mongoose**. 
@@ -134,21 +134,21 @@ node index.js
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/b5765d4420c45d1eaaa701122c1dbee457246efa)
 
-## Sobre max_user_watches
+### Sobre max_user_watches
 
 Nota: Si sale error con nodemon diciendo que no hay suficientes watches activados antes ejecutar `npm run max_user_watches`. Esto ejecuta `sudo sysctl fs.inotify.max_user_watches=582222 && sudo sysctl -p`. Mas info al respecto en este [link](https://code.visualstudio.com/docs/setup/linux#_visual-studio-code-is-unable-to-watch-for-file-changes-in-this-large-workspace-error-enospc)
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/c317ce9c067bb8ebccd01c4bd44fdd011548cb3b)
 
-# Creación del servidor de Node.js
+## Creación del servidor de Node.js
 
-## Creación ruta de prueba
+### Creación ruta de prueba
 
  - Usuamos la dependencia **express**.
  - Creamos servidor nodejs en la ruta http://localhost:3900/probando
  - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/0260d0d5449cf7cc704f32b45f1133215c86a7d5)
 
-## Devolver objeto json
+### Devolver objeto json
 
  - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/797a85a0f3f668354cc525f022ff93df9bc857cc)
 
@@ -162,15 +162,15 @@ curl localhost:3900/probando
  - Podemos especificar que la devolución es un objeto json [asi](https://github.com/pierregermain/MyReact/commit/6c34d35f2c292205f5d62615a9ed4d4cbc3936cb).
  - Si queremos devolver un array de objetos json lo haríamos [asi](https://github.com/pierregermain/MyReact/commit/f3c32d0ebe8759316b07e8d6c16c028f71c392e0).
 
-## Crear varias rutas
+### Crear varias rutas
 
 [Commit relacionado
 ](https://github.com/pierregermain/MyReact/commit/828955a90110ee55d67fecfe354849d8182802f5)
 
-# Crear Modelos usando Mongoose
+## Crear Modelos usando Mongoose
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/a9717f395bf1cbc23b0a1a6b3b5d8459b909e52b)
 
-# Creando una Ruta de prueba 
+## Creando una Ruta de prueba 
 
 Creamos la siguiente Ruta de prueba: http://localhost:3900/api/ruta-de-prueba usando Ruta / Controlador.
 
@@ -185,7 +185,7 @@ Nos devuelve:
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/6b7827911b0668e4c2edc9b4ca98e00acb3d6986)
 
-## Creando Varias Rutas de prueba
+### Creando Varias Rutas de prueba
 
 [Limpiamos](https://github.com/pierregermain/MyReact/commit/e17b99a04d279fdf70883e4bb782dfdcddb28630) el index.js pasando la ruta de prueba hardcodeada al fichero de rutas y creando un nuevo método en el controlador en el siguiente [commit](https://github.com/pierregermain/MyReact/commit/4e5e7106942cd33b0a94bec5d0910af1402a4693).
 
@@ -194,7 +194,10 @@ Las rutas disponibles serán
 localhost:3900/api/curso
 localhost:3900/api/article
 
-# Ruta para crear Articulos
+# CRUD - Create / Read / Update / Delete
+
+
+## Creacón de una ruta para crear Articulos
 
 ruta: http://localhost:3900/api/create
 
@@ -205,10 +208,8 @@ Ojo: Las rutas para crear datos son de tipo POST, no GET
 En Postman:
 
 
-
 ![image](https://user-images.githubusercontent.com/6091588/217511927-935822a9-589e-4048-98be-9608d675bbd8.png)
 
-# CRUD - Create / Read / Update / Delete
 
 ## Crear artículos (create)
 
@@ -222,7 +223,6 @@ En Postman:
  - Podemos [concatenar](https://github.com/pierregermain/MyReact/commit/2fb3e4bc05abc60ccc51b889eaaa9f9347ff52f1) consultas, y asi [limitar](https://github.com/pierregermain/MyReact/commit/e81dc5cd1e901f3514d7fb9ed55f28dd7f0d84ec) la cantidad de datos devueltos.
  - Podemos recibir parámetros [opcionales](https://github.com/pierregermain/MyReact/commit/2c70835c0bd8436d2a7e499bfd3718e4915c136f) por la URL.
  - Podemos crear un nuevo endpoint para buscar artículos por [id](https://github.com/pierregermain/MyReact/commit/4c419e3f958f972351697c3c30ea64bcc0e0c08a).
-
 
 ## Borrar artículos (delete)
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/0f1164026f184bbe1e4b544bb81246d6a131056d)
@@ -239,11 +239,13 @@ En Postman:
 
 ![image](https://user-images.githubusercontent.com/6091588/217662638-870ecda6-65d7-4d10-be3c-86327180cf44.png)
 
-# Crear Helper para validación de datos
+# Otras funciones de nuestra API
+
+## Crear Helper para validación de datos
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/5769f172734563571019b4d791c8be447087c089)
 
-# Trabajo con imágenes
+## Trabajo con imágenes
 
  - Para trabajar con imágenes usamos la librería middleware [multer](https://www.npmjs.com/package/multer).
  - Primero creamos la [ruta sin multer](https://github.com/pierregermain/MyReact/commit/512e9d9911ffc637e7a55b8d9130f143bfe127ef).
@@ -261,7 +263,7 @@ A su vez la imágen queda subida al siguiente directorio
 
  - Luego [validamos](https://github.com/pierregermain/MyReact/commit/11a432e93de7f8d4bde63937af3021c67e40f8a2) que el fichero subido sea correcto.
 
-## Añadir fichero al Artículo
+### Añadir fichero al Artículo
 
  - [Añadir](https://github.com/pierregermain/MyReact/commit/b9bb2efa727c6c6436aa475c11ab4988053cb040) imágen a Artículo.
 
@@ -269,7 +271,7 @@ Resultado:
 
 ![image](https://user-images.githubusercontent.com/6091588/217799254-38137bef-a2c5-4ebb-8ea7-b93f9c008e7c.png)
 
-## Añadir Ruta para poder visualizar en el navegador una imágen subida
+### Añadir Ruta para poder visualizar en el navegador una imágen subida
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/ad0d181ef0ce063b119c1bc4b29794e4be6e3287)
 
@@ -279,7 +281,7 @@ Resultado:
 ![image](https://user-images.githubusercontent.com/6091588/217802748-ee441c92-0b0f-42d1-8d51-6d3a59cd4d8d.png)
 
 
-# Buscador de Articulos
+## Buscador de Articulos
 
 [Commit relacionado
 ](https://github.com/pierregermain/MyReact/commit/dbc57f575b76a2415e4da0bce8f102df66332ddf)
