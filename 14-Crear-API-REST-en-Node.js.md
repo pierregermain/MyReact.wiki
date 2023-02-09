@@ -238,6 +238,11 @@ Resultado:
 
 ## Añadir Ruta para poder visualizar en el navegador una imágen subida
 
+Resultado:
+
+![image](https://user-images.githubusercontent.com/6091588/217802748-ee441c92-0b0f-42d1-8d51-6d3a59cd4d8d.png)
+
+
 
 
 
