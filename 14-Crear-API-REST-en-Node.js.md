@@ -282,6 +282,11 @@ Resultado:
 # Buscador de Articulos
 
 
+Resultado:
+
+![image](https://user-images.githubusercontent.com/6091588/217806619-9b4ced46-860b-463a-b654-e37a4a927bc7.png)
+
+
 
 
 
