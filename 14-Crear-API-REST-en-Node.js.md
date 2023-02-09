@@ -281,6 +281,9 @@ Resultado:
 
 # Buscador de Articulos
 
+[Commit relacionado
+](https://github.com/pierregermain/MyReact/commit/dbc57f575b76a2415e4da0bce8f102df66332ddf)
+
 
 Resultado:
 
