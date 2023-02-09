@@ -218,6 +218,11 @@ En Postman:
 
 ![image](https://user-images.githubusercontent.com/6091588/217786842-f64d4e0f-333e-4384-ad81-63e9a98613b8.png)
 
+y node nos devuelve lo siguiente
+
+![image](https://user-images.githubusercontent.com/6091588/217787552-44fee20f-1dcb-4496-bac6-e2bd443501b5.png)
+
+
 
 
 
