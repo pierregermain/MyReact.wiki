@@ -208,8 +208,7 @@ En Postman:
 
 # Crear Helper para validación de datos
 
-[176](https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33185354#overview)
-
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/5769f172734563571019b4d791c8be447087c089)
 
 
 
