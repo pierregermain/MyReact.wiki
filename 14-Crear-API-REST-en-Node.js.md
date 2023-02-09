@@ -3,7 +3,7 @@
 	- [Instalar una versión de node](#instalar-una-versión-de-node)
 - [Creación API RESTful con NodeJS](#creación-api-restful-con-nodejs)
 	- [Software necesario](#software-necesario)
-- [Postman](#postman)
+		- [Postman](###postman)
 - [Crear nuevo poyecto de Node](#crear-nuevo-poyecto-de-node)
 - [Instalación dependencias para hacer la API REST](#instalación-dependencias-para-hacer-la-api-rest)
 - [Hello World](#hello-world)
@@ -61,7 +61,7 @@ nvm install v18.14.0
  - Tener *Mongodb* corriendo.
  - Usar *Postman* para hacer las pruebas. Instalarlo con apt.
 
-# Postman
+### Postman
 
 Probamos que funcione:
 
