@@ -228,7 +228,14 @@ A su vez la imágen queda subida al siguiente directorio
 
  - Luego [validamos](https://github.com/pierregermain/MyReact/commit/11a432e93de7f8d4bde63937af3021c67e40f8a2) que el fichero subido sea correcto.
 
-## Añadir fichero al Article
+## Añadir fichero al Artículo
+
+ - [Añadir](https://github.com/pierregermain/MyReact/commit/b9bb2efa727c6c6436aa475c11ab4988053cb040) imágen a Artículo.
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/6091588/217799254-38137bef-a2c5-4ebb-8ea7-b93f9c008e7c.png)
+
 
 
 
