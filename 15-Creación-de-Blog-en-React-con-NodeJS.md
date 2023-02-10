@@ -27,5 +27,4 @@ Nos vamos a [localhost](http://localhost:5173/)
 
 # Estructura y componentes
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33840800#learning-tools
-
+ - El layout será cómo en el proyecto [05-maquetación](https://github.com/pierregermain/MyReact/tree/main/master-react/05-maquetacion)
