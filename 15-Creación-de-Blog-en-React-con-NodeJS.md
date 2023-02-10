@@ -28,3 +28,4 @@ Nos vamos a [localhost](http://localhost:5173/)
 # Estructura y componentes
 
  - El layout será cómo en el proyecto [05-maquetación](https://github.com/pierregermain/MyReact/tree/main/master-react/05-maquetacion)
+ - Creamos la [estructura básica](https://github.com/pierregermain/MyReact/commit/170df483f0cd2713a7ee6b34d24ffac1829a233e) de la web
