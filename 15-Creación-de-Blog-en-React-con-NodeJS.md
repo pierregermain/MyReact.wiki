@@ -25,6 +25,7 @@ Nos vamos a [localhost](http://localhost:5173/)
 
 [Script](https://github.com/pierregermain/MyReact/blob/main/master-react/15-blog/arrancar-proyecto.sh)
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33824512#learning-tools
+# Estructura y componentes
 
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33840800#learning-tools
 
