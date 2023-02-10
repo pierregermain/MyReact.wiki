@@ -23,7 +23,7 @@ Nos vamos a [localhost](http://localhost:5173/)
 
 # Script para ejecutar el MERN Stack
 
-[commit relacionado](https://github.com/pierregermain/MyReact/commit/9a7e4a9ad58e9299552a642c6cd609b439f4c621)
+[Script](https://github.com/pierregermain/MyReact/blob/main/master-react/15-blog/arrancar-proyecto.sh)
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33824512#learning-tools
 
