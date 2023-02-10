@@ -29,4 +29,9 @@ Nos vamos a [localhost](http://localhost:5173/)
 
  - El layout será cómo en el proyecto [05-maquetación](https://github.com/pierregermain/MyReact/tree/main/master-react/05-maquetacion)
  - Creamos la [estructura básica](https://github.com/pierregermain/MyReact/commit/170df483f0cd2713a7ee6b34d24ffac1829a233e) de la web
- - Creamos las rutas.
+ - Creamos las [rutas](https://github.com/pierregermain/MyReact/commit/3d425ee01be43ef1b20077df050b0f47494de6dd).
+ - Añadimos [maquetación](https://github.com/pierregermain/MyReact/commit/d4384bc72b0aa5c9c3c1e2f229925d27e2c8e4a8).
+
+
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33872246#learning-tools
