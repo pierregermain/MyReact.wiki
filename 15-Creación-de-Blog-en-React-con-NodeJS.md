@@ -42,7 +42,7 @@ Nos vamos a [localhost](http://localhost:5173/)
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/33872246#learning-tools
 
- - Hardcodeamos los artículos
+ - [Hardcodeamos los artículos](https://github.com/pierregermain/MyReact/commit/c8caed7ab3512d7e7b9dcf2e47d1a6621efe485c)
 
 ![image](https://user-images.githubusercontent.com/6091588/218506552-eef7fc5d-b284-487f-b6ec-cc34aae924e0.png)
 
