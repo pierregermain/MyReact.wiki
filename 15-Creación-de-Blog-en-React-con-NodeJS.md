@@ -49,3 +49,4 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
  - Mostar [artículos harcodeados](https://github.com/pierregermain/MyReact/commit/8592fdd91c40f89ea34557dfd03d36b849fd9c34)
  - Mostar artículos por [petición Ajax](https://github.com/pierregermain/MyReact/commit/c4be2ef99920f82b210166ca4a9f5c8cec065863)
  - Metemos la petición en un [helper de petición de Ajax](https://github.com/pierregermain/MyReact/commit/eb40e9eb8e81fb38c64cde16ffc6fbf46cafb346).
+ - Metemos la parte de listar artículos en un componente aparte. [Commit relacionado](https://github.com/pierregermain/MyReact/commit/6daaf7c2c2f0a907c87d29d253cb4ef02dfa5ad2)
