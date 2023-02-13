@@ -32,6 +32,7 @@ Nos vamos a [localhost](http://localhost:5173/)
  - Creamos las [rutas](https://github.com/pierregermain/MyReact/commit/3d425ee01be43ef1b20077df050b0f47494de6dd).
  - Añadimos [maquetación](https://github.com/pierregermain/MyReact/commit/d4384bc72b0aa5c9c3c1e2f229925d27e2c8e4a8).
  - Actualizamos [Nav](https://github.com/pierregermain/MyReact/commit/d57e7360f781796df80fcb962d1578610d1fc25b).
+ - Actualizamos [maquetación](https://github.com/pierregermain/MyReact/commit/92e4d076c92066b2991202c6bc41d6fb3b3b343a) para Artículo
 
 
 
