@@ -31,6 +31,7 @@ Nos vamos a [localhost](http://localhost:5173/)
  - Creamos la [estructura básica](https://github.com/pierregermain/MyReact/commit/170df483f0cd2713a7ee6b34d24ffac1829a233e) de la web
  - Creamos las [rutas](https://github.com/pierregermain/MyReact/commit/3d425ee01be43ef1b20077df050b0f47494de6dd).
  - Añadimos [maquetación](https://github.com/pierregermain/MyReact/commit/d4384bc72b0aa5c9c3c1e2f229925d27e2c8e4a8).
+ - Actualizamos [Nav](https://github.com/pierregermain/MyReact/commit/d57e7360f781796df80fcb962d1578610d1fc25b).
 
 
 
