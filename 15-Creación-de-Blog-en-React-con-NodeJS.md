@@ -46,3 +46,4 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
 
 ![image](https://user-images.githubusercontent.com/6091588/218506552-eef7fc5d-b284-487f-b6ec-cc34aae924e0.png)
 
+ - Mostar [artículos harcodeados](https://github.com/pierregermain/MyReact/commit/8592fdd91c40f89ea34557dfd03d36b849fd9c34)
