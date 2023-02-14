@@ -36,6 +36,26 @@ Nos vamos a [localhost](http://localhost:5173/)
 
 # CRUD
 
+Recordemos nuestras rutas
+
+```
+// Rutas GET (obtener datos)
+router.get("/read/:last?", articleController.read);
+router.get("/readone/:id?", articleController.readone);
+router.get("/image/:file", articleController.image);
+router.get("/search/:search", articleController.search);
+
+// Rutas Delete (borrar datos)
+router.delete("/delete/:id?", articleController.remove);
+
+// Rutas PUT (editar datos)
+router.put("/edit/:id?", articleController.edit);
+
+// Rutas POST (crear datos)
+router.post("/create", articleController.create);
+router.post("/upload-image/:id", [uploads.single("file0")], articleController.uploadImage);
+```
+
 ## READ Artículos
 
 
