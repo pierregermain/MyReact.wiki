@@ -74,5 +74,5 @@ https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-
 ## CREATE Artículos
  - Creamos el [formulario](https://github.com/pierregermain/MyReact/commit/7ac88ff5598952dde357b7b9a0fd988071e2eece) con sus estilos.
  - [Recogemos los datos](https://github.com/pierregermain/MyReact/commit/d481e9044d279a7eb357077b5d588132c32063d0) del formulario.
- - Guardamos los datos
+ - Realizamos la funcionalidad para [guardar los datos en db](https://github.com/pierregermain/MyReact/commit/28ec46c577d333e3352c2c75695852f472f6015f).
  - Funcionalidad con imágenes.
