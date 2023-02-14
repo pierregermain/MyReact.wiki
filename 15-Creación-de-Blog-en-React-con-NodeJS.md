@@ -36,7 +36,7 @@ Nos vamos a [localhost](http://localhost:5173/)
 
 # CRUD
 
-Recordemos nuestras rutas
+Recordemos nuestras rutas de nuestro [api-rest](https://github.com/pierregermain/MyReact/wiki/14-Crear-API-REST-en-Node.js).
 
 ```
 // Rutas GET (obtener datos)
