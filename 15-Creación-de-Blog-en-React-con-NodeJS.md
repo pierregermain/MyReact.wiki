@@ -72,3 +72,6 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
  - [Recogemos los datos](https://github.com/pierregermain/MyReact/commit/d481e9044d279a7eb357077b5d588132c32063d0) del formulario.
  - Realizamos la funcionalidad para [guardar los datos en db](https://github.com/pierregermain/MyReact/commit/28ec46c577d333e3352c2c75695852f472f6015f).
  - Funcionalidad con imágenes.
+
+### Subir Imágen
+ - Funcionalidad para [subir imágen](https://github.com/pierregermain/MyReact/commit/51c4f952edd300d0de854265c3a6eb7dfaf0e4d4).
