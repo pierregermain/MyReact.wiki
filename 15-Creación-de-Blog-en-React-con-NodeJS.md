@@ -77,3 +77,7 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
  - Pequeñó fix para poder interpretar si se han subido o no imágenes poniendo un nuevo estado [status_img](https://github.com/pierregermain/MyReact/commit/48ebebbe78dc34f51f7775de0dbda2293bf7e172) en la API.
  - Visualizar imágen en el [fontend](https://github.com/pierregermain/MyReact/commit/7cf63e815eafcc7301554023f5f49ede3a6eebc2).
 
+## DELETE
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34099316#learning-tools
+
