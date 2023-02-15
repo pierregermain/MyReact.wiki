@@ -79,5 +79,4 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
 
 ## DELETE
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34099316#learning-tools
-
+ - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/80e075c5ec63623d3214cb534162749ff2878ca8)
