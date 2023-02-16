@@ -87,8 +87,8 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
 
 **- TODO Hacer un fix para que funcione Ajax.**
 
-
-
 # Funcionalidad Buscar
+ - Añadimos la [ruta](https://github.com/pierregermain/MyReact/commit/d9edca1be15cf43bd539a05160f7b84b3bc36d99) y el page de búsqueda.
+ - Usamos el hook [useNavigate](https://github.com/pierregermain/MyReact/commit/82e787666c50f3e5adbac863e6cd2e79264ffaee) para el Sidebar para que redireccione al componente buscar a la hora de buscar algo.
 
 - Commit relacionado
