@@ -34,7 +34,9 @@ Nos vamos a [localhost](http://localhost:5173/)
  - Actualizamos [Nav](https://github.com/pierregermain/MyReact/commit/d57e7360f781796df80fcb962d1578610d1fc25b).
  - Actualizamos [maquetación](https://github.com/pierregermain/MyReact/commit/92e4d076c92066b2991202c6bc41d6fb3b3b343a) para Artículo
 
-# CRUD
+# Funcionalidad CRUD
+
+## Las Rutas
 
 Recordemos nuestras rutas de nuestro [api-rest](https://github.com/pierregermain/MyReact/wiki/14-Crear-API-REST-en-Node.js).
 
