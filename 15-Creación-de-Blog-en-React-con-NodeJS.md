@@ -84,7 +84,8 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
 ## UPDATE
  - Añadimos el [componente Editar](https://github.com/pierregermain/MyReact/commit/2c4f4d5b233ab72f0c4ec090e2261070652a4067) para poder cargar un artículo con sus campos correspondientes. Este componente esta basado en el componente Crear.
  - Añadimos a los campos el value por defecto y la [funcionalidad Ajax](https://github.com/pierregermain/MyReact/commit/2f5b5aa573c577c7165d6c1e0c0a76e903531588).
-** - TODO Hacer un fix para que funcione Ajax.**
+
+**- TODO Hacer un fix para que funcione Ajax.**
 
 
 
