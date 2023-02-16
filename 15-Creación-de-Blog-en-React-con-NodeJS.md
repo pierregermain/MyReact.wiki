@@ -91,4 +91,4 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
  - Añadimos la [ruta](https://github.com/pierregermain/MyReact/commit/d9edca1be15cf43bd539a05160f7b84b3bc36d99) y el page de búsqueda.
  - Usamos el hook [useNavigate](https://github.com/pierregermain/MyReact/commit/82e787666c50f3e5adbac863e6cd2e79264ffaee) para el Sidebar para que redireccione al componente buscar a la hora de buscar algo.
  - Añadimos la funcionalidad de [buscar](https://github.com/pierregermain/MyReact/commit/fa7729e798aa56532ea0d9a3d0c6a968c4d6cf67).
- - **TODO FIX FUNCIONE AJAX**
+ - Realizamos un [fix](https://github.com/pierregermain/MyReact/commit/bf8606c1ce362d722f1d04532f3e62d7b9328b1a) en el componente para que funcione bien la búsqueda. También realizamos otro fix en nuestro [helper](https://github.com/pierregermain/MyReact/commit/bfbd55f513ce02cf36e817c6236e8aa649c388d1) de Ajax.
