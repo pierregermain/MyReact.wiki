@@ -82,6 +82,7 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
  - [Commit relacionado](https://github.com/pierregermain/MyReact/commit/80e075c5ec63623d3214cb534162749ff2878ca8)
 
 ## UPDATE
+ - Añadimos el [componente Editar](https://github.com/pierregermain/MyReact/commit/2c4f4d5b233ab72f0c4ec090e2261070652a4067) para poder cargar un artículo con sus campos correspondientes
 
 
 
