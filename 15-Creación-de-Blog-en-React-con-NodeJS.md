@@ -93,3 +93,7 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
  - Usamos el hook [useNavigate](https://github.com/pierregermain/MyReact/commit/82e787666c50f3e5adbac863e6cd2e79264ffaee) para el Sidebar para que redireccione al componente buscar a la hora de buscar algo.
  - Añadimos la funcionalidad de [buscar](https://github.com/pierregermain/MyReact/commit/fa7729e798aa56532ea0d9a3d0c6a968c4d6cf67).
  - Realizamos un [fix](https://github.com/pierregermain/MyReact/commit/bf8606c1ce362d722f1d04532f3e62d7b9328b1a) en el componente para que funcione bien la búsqueda. También realizamos otro fix en nuestro [helper](https://github.com/pierregermain/MyReact/commit/bfbd55f513ce02cf36e817c6236e8aa649c388d1) de Ajax.
+
+# Página Individual de un artículo
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34111354#overview
