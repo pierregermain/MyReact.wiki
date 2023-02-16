@@ -85,8 +85,8 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
 
  - Añadimos el [componente Editar](https://github.com/pierregermain/MyReact/commit/2c4f4d5b233ab72f0c4ec090e2261070652a4067) para poder cargar un artículo con sus campos correspondientes. Este componente esta basado en el componente Crear.
  - Añadimos a los campos el value por defecto y la [funcionalidad Ajax](https://github.com/pierregermain/MyReact/commit/2f5b5aa573c577c7165d6c1e0c0a76e903531588).
-
-**- TODO Hacer un fix para que funcione Ajax.**
+ - Realizamos un [fix](https://github.com/pierregermain/MyReact/commit/77ed5e13d0ebbac53cedcd04ae94f87e96bbebd3) para poder subir imágenes.
+ - **OJO**: Tengase en cuenta que al editar un artículo, cómo la validación es la misma que al crear un artículo te va pedir que edites el título y la descripción.
 
 # Funcionalidad Buscar
  - Añadimos la [ruta](https://github.com/pierregermain/MyReact/commit/d9edca1be15cf43bd539a05160f7b84b3bc36d99) y el page de búsqueda.
