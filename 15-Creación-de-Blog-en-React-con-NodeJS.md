@@ -98,4 +98,4 @@ router.post("/upload-image/:id", [uploads.single("file0")], articleController.up
 
 # Página Individual de un artículo
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34111354#overview
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/743db2bf18676dff5a6842376379517d5a8c961a)
