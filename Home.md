@@ -50,3 +50,5 @@ y agregamos nuestro comando start al package.json
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/ba01b03d1af29017d3ff677a9cbcb540b717b6b8)
 
  - Agregamos [script se arranque](https://github.com/pierregermain/MyReact/commit/d87474f7958c85dca61757109688dbcf6b3d41c8).
+ - Probamos ruta tipo [hello world](https://github.com/pierregermain/MyReact/commit/0bb414dc8e5f3af401f74f181e9dcc44a0607bcb).
+ - Creamos [controladores y rutas](https://github.com/pierregermain/MyReact/commit/21df48455f373ef482e197f30e75107fc0f88d90) de prueba para el proyecto.
