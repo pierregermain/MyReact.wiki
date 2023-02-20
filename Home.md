@@ -48,3 +48,5 @@ v
 y agregamos nuestro comando start al package.json
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/ba01b03d1af29017d3ff677a9cbcb540b717b6b8)
+
+ - Agregamos [script se arranque](https://github.com/pierregermain/MyReact/commit/d87474f7958c85dca61757109688dbcf6b3d41c8).
