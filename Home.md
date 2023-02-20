@@ -31,18 +31,18 @@ v
 ## Ejecutamos los siguientes comandos
 
 ```
- 2006  npm init
- 2012  npm install express #Dependencias de comunicaciones para la API
- 2013  npm install mongoose #Trabajar con la db facilmente
- 2014  npm install mongoose-pagination
- 2015  npm install multer #Poder subir ficheros
- 2016  npm install moment #Trabajar con fechas
- 2017  npm install validator #Validar datos
- 2018  npm install bcrypt-nodejs #Cifrar strings para contraseñas
- 2020  npm install jwt-simple #Trabajar con JWT
- 2021  npm install cors #Accesos cruzados entre dominios
- 2022  npm install nodemon --dev#Trabajar en dev
- 2023  npm install nodemon --save-dev #Trabajar en dev
+npm init
+npm install express #Dependencias de comunicaciones para la API
+npm install mongoose #Trabajar con la db facilmente
+npm install mongoose-pagination
+npm install multer #Poder subir ficheros
+npm install moment #Trabajar con fechas
+npm install validator #Validar datos
+npm install bcrypt-nodejs #Cifrar strings para contraseñas
+npm install jwt-simple #Trabajar con JWT
+npm install cors #Accesos cruzados entre dominios
+npm install nodemon --dev#Trabajar en dev
+npm install nodemon --save-dev #Trabajar en dev
 ```
 
 y agregamos nuestro comando start al package.json
