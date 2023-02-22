@@ -52,3 +52,9 @@ y agregamos nuestro comando start al package.json
  - Agregamos [script se arranque](https://github.com/pierregermain/MyReact/commit/d87474f7958c85dca61757109688dbcf6b3d41c8).
  - Probamos ruta tipo [hello world](https://github.com/pierregermain/MyReact/commit/0bb414dc8e5f3af401f74f181e9dcc44a0607bcb).
  - Creamos [controladores y rutas](https://github.com/pierregermain/MyReact/commit/21df48455f373ef482e197f30e75107fc0f88d90) de prueba para el proyecto.
+
+# Entidad Usuario
+
+A nivel de base de datos se guardará la entidad una vez que hagamos el registro desde la propia API (usando en principi postman)
+
+ - [Creación de la entidad](https://github.com/pierregermain/MyReact/commit/ab4ec4b81e6415482714bcce375d3bb5cf7f97e2)
