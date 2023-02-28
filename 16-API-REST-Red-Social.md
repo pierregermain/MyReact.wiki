@@ -56,3 +56,4 @@ y agregamos nuestro comando start al package.json
 A nivel de base de datos se guardará la entidad una vez que hagamos el registro desde la propia API (usando en principi postman)
 
  - [Creación de la entidad](https://github.com/pierregermain/MyReact/commit/ab4ec4b81e6415482714bcce375d3bb5cf7f97e2)
+ - [Validacion de datos](https://github.com/pierregermain/MyReact/commit/fae0f913938ffc9efc16c3dafd10999f34b6b490) al registrar usuario.
