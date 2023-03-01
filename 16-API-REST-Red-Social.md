@@ -62,3 +62,5 @@ A nivel de base de datos se guardará la entidad una vez que hagamos el registro
  - [Verificación de contraseña](https://github.com/pierregermain/MyReact/commit/65cf64bf2acf7336dd5b1851361ddc1bcf72ee3b) y devolver datos sueltos en el response
  - Crear [token jwt](https://github.com/pierregermain/MyReact/commit/e531a94c23deb0382be1363e24f83b4f2ef321d2) de authentificación.
  - Uso de Middleware para la authentificación.
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34512180#overview
