@@ -57,3 +57,6 @@ A nivel de base de datos se guardará la entidad una vez que hagamos el registro
 
  - [Creación de la entidad](https://github.com/pierregermain/MyReact/commit/ab4ec4b81e6415482714bcce375d3bb5cf7f97e2)
  - [Validacion de datos](https://github.com/pierregermain/MyReact/commit/fae0f913938ffc9efc16c3dafd10999f34b6b490) al registrar usuario.
+ - [Crear simple login](https://github.com/pierregermain/MyReact/commit/464ceecea0b98b166290c69d04d574d1928c6a91) sin verificación de contraseña
+ - [Quitar contraseña](https://github.com/pierregermain/MyReact/commit/c48b4c4ccc3eb523a10c4d50f017d4679a221fec) del response con select
+ - [Verificación de contraseña](https://github.com/pierregermain/MyReact/commit/65cf64bf2acf7336dd5b1851361ddc1bcf72ee3b) y devolver datos sueltos en el response
