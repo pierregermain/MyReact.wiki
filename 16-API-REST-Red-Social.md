@@ -76,3 +76,7 @@ Luego usamos la ruta de prueba y le mandamos el token:
  - [Devolvemos los datos del usuario](https://github.com/pierregermain/MyReact/commit/80e50070d0c9f803c568479ed856b7e073216547) desde el middleware
 
  - [Fix fecha de expiración](https://github.com/pierregermain/MyReact/commit/65e33030efd27da73223551296d4ab885002d3ad).
+
+## Datos Perfil de usuario
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34512186#overview
