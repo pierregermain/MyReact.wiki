@@ -61,6 +61,18 @@ A nivel de base de datos se guardará la entidad una vez que hagamos el registro
  - [Quitar contraseña](https://github.com/pierregermain/MyReact/commit/c48b4c4ccc3eb523a10c4d50f017d4679a221fec) del response con select
  - [Verificación de contraseña](https://github.com/pierregermain/MyReact/commit/65cf64bf2acf7336dd5b1851361ddc1bcf72ee3b) y devolver datos sueltos en el response
  - Crear [token jwt](https://github.com/pierregermain/MyReact/commit/e531a94c23deb0382be1363e24f83b4f2ef321d2) de authentificación.
- - [Uso de Middleware](https://github.com/pierregermain/MyReact/commit/252de54045c07dbe5c8b1af3cbb394a7f70fec46) para la authentificación usando la ruta de prueba.
+ - [Uso de Middleware](https://github.com/pierregermain/MyReact/commit/252de54045c07dbe5c8b1af3cbb394a7f70fec46) para la authentificación usando la ruta de prueba con sus respectivos [fixes](https://github.com/pierregermain/MyReact/commit/309d06602e228de9b25a5e5c4fa524a6dcef1ac2).
+
+## Uso del Middleware de autentificación
+
+Primero hacemos login, obtenemos el token:
+
+![image](https://user-images.githubusercontent.com/6091588/222565935-8d30f5c8-c525-4367-b540-3fec42bf41a2.png)
+
+Luego usamos la ruta de prueba y le mandamos el token:
+
+![image](https://user-images.githubusercontent.com/6091588/222565766-3ed703d4-be36-467a-a5ea-89a6026c8ea0.png)
+
+
 
 https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34512180#overview
