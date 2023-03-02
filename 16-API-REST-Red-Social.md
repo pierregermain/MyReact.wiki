@@ -73,6 +73,6 @@ Luego usamos la ruta de prueba y le mandamos el token:
 
 ![image](https://user-images.githubusercontent.com/6091588/222565766-3ed703d4-be36-467a-a5ea-89a6026c8ea0.png)
 
-
-
  - [Devolvemos los datos del usuario](https://github.com/pierregermain/MyReact/commit/80e50070d0c9f803c568479ed856b7e073216547) desde el middleware
+
+ - [Fix fecha de expiración](https://github.com/pierregermain/MyReact/commit/65e33030efd27da73223551296d4ab885002d3ad).
