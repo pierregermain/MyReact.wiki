@@ -90,6 +90,7 @@ Notese que pasamos el token de autorización al hacer la llamada
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/a61fef9ec9e91f8d08608d94a4e13f87c58b54a7)
 
+## Edición de usuarios
 
 
 
