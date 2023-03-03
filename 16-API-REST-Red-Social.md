@@ -85,3 +85,7 @@ Luego usamos la ruta de prueba y le mandamos el token:
 Notese que pasamos el token de autorización al hacer la llamada
 
 ![image](https://user-images.githubusercontent.com/6091588/222625003-839b5564-ea5c-4e36-bd99-6516c1656f37.png)
+
+## Listado de usuarios
+
+
