@@ -79,4 +79,9 @@ Luego usamos la ruta de prueba y le mandamos el token:
 
 ## Datos Perfil de usuario
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34512186#overview
+[Commit relacionado
+](https://github.com/pierregermain/MyReact/commit/a61fef9ec9e91f8d08608d94a4e13f87c58b54a7)
+
+Notese que pasamos el token de autorización al hacer la llamada
+
+![image](https://user-images.githubusercontent.com/6091588/222625003-839b5564-ea5c-4e36-bd99-6516c1656f37.png)
