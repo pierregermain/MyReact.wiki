@@ -88,7 +88,7 @@ Notese que pasamos el token de autorización al hacer la llamada
 
 ## Listado de usuarios
 
-[Commit relacionado](https://github.com/pierregermain/MyReact/commit/a61fef9ec9e91f8d08608d94a4e13f87c58b54a7)
+[Commit relacionado][(https://github.com/pierregermain/MyReact/commit/a61fef9ec9e91f8d08608d94a4e13f87c58b54a7)](https://github.com/pierregermain/MyReact/commit/85572a5848c21ebfc3984549253e2aec7ca731ce)
 
 ## Edición de usuarios
 
