@@ -94,5 +94,11 @@ Notese que pasamos el token de autorización al hacer la llamada
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/89a50b4434d5d613c080f43fda414388b2fd453d)
 
+ - Quitar [callback](https://github.com/pierregermain/MyReact/commit/19e6e77812b658f248ce001d21996802e77ad1d4) usando await e async
+
+# Subir ficheros
+
+
+
 
 
