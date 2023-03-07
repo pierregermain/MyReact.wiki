@@ -98,6 +98,15 @@ Notese que pasamos el token de autorización al hacer la llamada
 
 # Subir ficheros
 
+A la hora de subir ficheros usamos multer, para subir fichero añadimos en postman el fichero tal cómo se puede ver en el siguiente pantallazo. El fichero quedaría subido en /uploads/avatars
+
+Commit relacionado
+
+
+![image](https://user-images.githubusercontent.com/6091588/223405736-29e2d3bd-37f2-4da1-8ac9-195a2174fc36.png)
+
+
+
 
 
 
