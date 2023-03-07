@@ -111,6 +111,13 @@ A la hora de subir ficheros usamos multer, para subir fichero añadimos en postm
 
 ## Endpoint para ver ficheros
 
+![image](https://user-images.githubusercontent.com/6091588/223468823-abad8ae6-8938-451d-91f4-688e87fd65c7.png)
+
+[Commit relacionado
+](https://github.com/pierregermain/MyReact/commit/116964274ca0da18849de1e267ad227596f0f8a0)
+
+# Controlador de Follows
+
 
 
 
