@@ -118,6 +118,17 @@ A la hora de subir ficheros usamos multer, para subir fichero añadimos en postm
 
 # Controlador de Follows
 
+Recordemos el modelo de datos de Follows:
+
+```
+                      +--------------+
+                      | FOLLOW       |
++---------<-----------+ -user        |
++---------<-----------+ -followed    |          
+                      | -created_at  |            -          
+                      +--------------+
+```
+
 
 
 
