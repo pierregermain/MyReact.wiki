@@ -100,8 +100,8 @@ Notese que pasamos el token de autorización al hacer la llamada
 
 A la hora de subir ficheros usamos multer, para subir fichero añadimos en postman el fichero tal cómo se puede ver en el siguiente pantallazo. El fichero quedaría subido en /uploads/avatars
 
-Commit relacionado
-
+[Commit relacionado
+](https://github.com/pierregermain/MyReact/commit/22051bb9e8971f9c2d11b17459c8efef795245b0)
 
 ![image](https://user-images.githubusercontent.com/6091588/223405736-29e2d3bd-37f2-4da1-8ac9-195a2174fc36.png)
 
