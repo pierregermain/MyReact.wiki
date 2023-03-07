@@ -105,6 +105,8 @@ A la hora de subir ficheros usamos multer, para subir fichero añadimos en postm
 
 ![image](https://user-images.githubusercontent.com/6091588/223405736-29e2d3bd-37f2-4da1-8ac9-195a2174fc36.png)
 
+- Adaptamos la subida para que sólo se suban cierto tipo de imágenes.
+
 
 
 
