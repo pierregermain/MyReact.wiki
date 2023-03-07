@@ -96,7 +96,9 @@ Notese que pasamos el token de autorización al hacer la llamada
 
  - Quitar [callback](https://github.com/pierregermain/MyReact/commit/19e6e77812b658f248ce001d21996802e77ad1d4) usando await e async
 
-# Subir ficheros
+# Endpoints para ver y subir Ficheros
+
+## Subir ficheros
 
 A la hora de subir ficheros usamos multer, para subir fichero añadimos en postman el fichero tal cómo se puede ver en el siguiente pantallazo. El fichero quedaría subido en /uploads/avatars
 
@@ -107,7 +109,7 @@ A la hora de subir ficheros usamos multer, para subir fichero añadimos en postm
 
 - [validación](https://github.com/pierregermain/MyReact/commit/dded9df3922a888129b3696c794a348a36f07f5d) de imágen.
 
-
+## Endpoint para ver ficheros
 
 
 
