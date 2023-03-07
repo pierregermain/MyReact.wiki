@@ -129,6 +129,15 @@ Recordemos el modelo de datos de Follows:
                       +--------------+
 ```
 
+# Creación del Modelo
+
+## Acciones
+
+### Guardar follow
+
+### Borrar follow
+
+### Listado follow
 
 
 
