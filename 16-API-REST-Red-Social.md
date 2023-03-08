@@ -141,7 +141,7 @@ Commits relacionados para crear el route sin realizar acciones:
 
 ## Acciones
 
-### Guardar follow
+### Guardar follow (Acción de seguir)
 
 ### Borrar follow
 
