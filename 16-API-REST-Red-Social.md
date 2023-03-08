@@ -116,6 +116,8 @@ A la hora de subir ficheros usamos multer, para subir fichero añadimos en postm
 [Commit relacionado
 ](https://github.com/pierregermain/MyReact/commit/116964274ca0da18849de1e267ad227596f0f8a0)
 
+- Pequeño [fix](https://github.com/pierregermain/MyReact/commit/52fd6602b5935f726c621822b04f220112a0cc31) a la hora de buscar el usuario actual.
+
 # Controlador de Follows
 
 Recordemos el modelo de datos de Follows:
