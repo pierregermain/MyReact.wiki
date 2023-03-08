@@ -133,6 +133,12 @@ Recordemos el modelo de datos de Follows:
 
 # Creación del Modelo
 
+Commits relacionados para crear el route sin realizar acciones:
+ - Creción del [modelo](https://github.com/pierregermain/MyReact/commit/6fea957d145c5af08b306b21a41fe490a1c5976f).
+ - Creación del método [save](https://github.com/pierregermain/MyReact/commit/3db2e81f4b68585830dfa3b72126a2f5953afa38) que por ahora no hace nada.
+ - [fix](https://github.com/pierregermain/MyReact/commit/6ff04db3582f18195f48b1626c55262e64f1a353) del modelo de datos.
+ - devolver datos en el [save](https://github.com/pierregermain/MyReact/commit/ef6d542a973e13c7ffacccf16e923241b06f9fd5)
+
 ## Acciones
 
 ### Guardar follow
