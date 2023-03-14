@@ -151,8 +151,5 @@ Commits relacionados para crear el route sin realizar acciones:
 
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/2c4aec0e053a2e80ea2c0cb6c3cd5488f452223b)
 
-### Listado follow
-
-
-
+### Listado de usuarios que sigue un usuario
 
