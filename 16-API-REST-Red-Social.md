@@ -221,3 +221,10 @@ Ejemplo: Sacar la pagina dos del listado
 
 ![image](https://user-images.githubusercontent.com/6091588/225332024-713bbdf7-387f-4ec7-83d4-0ba539d8aeb0.png)
 
+ - Sacamos los datos de nuestros followers y los usuarios que seguimos (user_following)
+
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/6b6ae663fa6aaf6ebd143eaa919276401e5d33fc)
+
+
+
+
