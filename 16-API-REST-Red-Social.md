@@ -148,11 +148,13 @@ Commits relacionados para crear el route sin realizar acciones:
 
 ### Guardar follow (Acción de seguir)
 
-Info que se manda:
-
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/d53534358bee2eaf199f879b6467e10a04aeef6c)
 
+Info que se manda:
+
 ![image](https://user-images.githubusercontent.com/6091588/225289288-20c68cac-0c7d-4979-99ca-5b513c4e7c46.png)
+
+![image](https://user-images.githubusercontent.com/6091588/225288740-83c0e07c-0ae5-4242-9929-de6d46587f33.png)
 
 
 Mandamos nuestro token de Authentication. Este lo recibimos mediante las siguientes líneas
@@ -161,7 +163,6 @@ Mandamos nuestro token de Authentication. Este lo recibimos mediante las siguien
   const identity = req.user;
 ```
 
-![image](https://user-images.githubusercontent.com/6091588/225288740-83c0e07c-0ae5-4242-9929-de6d46587f33.png)
 
 
 ### Borrar follow
