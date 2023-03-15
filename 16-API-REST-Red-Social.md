@@ -124,14 +124,19 @@ Recordemos el modelo de datos de Follows:
 
 ```
                       +--------------+
-                      | FOLLOW       |
-+---------<-----------+ -user        |
-+---------<-----------+ -followed    |          
-                      | -created_at  |            -          
+                      | FOLLOW       | 
+                      | _id          |
++---------<-----------+  user        |
++---------<-----------+  followed    |          
+                      |  created_at  |            -          
                       +--------------+
 ```
 
-# Creación del Modelo
+En la tabla Follow, el campo *user* es el ID del usuario que sigue al usuario *followed*.
+
+
+
+## Creación del Modelo Follow
 
 Commits relacionados para crear el route sin realizar acciones:
  - Creción del [modelo](https://github.com/pierregermain/MyReact/commit/6fea957d145c5af08b306b21a41fe490a1c5976f).
@@ -143,7 +148,21 @@ Commits relacionados para crear el route sin realizar acciones:
 
 ### Guardar follow (Acción de seguir)
 
+Info que se manda:
+
 [Commit relacionado](https://github.com/pierregermain/MyReact/commit/d53534358bee2eaf199f879b6467e10a04aeef6c)
+
+![image](https://user-images.githubusercontent.com/6091588/225289288-20c68cac-0c7d-4979-99ca-5b513c4e7c46.png)
+
+
+Mandamos nuestro token de Authentication. Este lo recibimos mediante las siguientes líneas
+
+```
+  const identity = req.user;
+```
+
+![image](https://user-images.githubusercontent.com/6091588/225288740-83c0e07c-0ae5-4242-9929-de6d46587f33.png)
+
 
 ### Borrar follow
 
