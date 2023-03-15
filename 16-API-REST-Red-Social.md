@@ -230,9 +230,17 @@ Ejemplo: Sacar la pagina dos del listado
 
 ### Otras funcionalidad
 
- - Ver si seguimos un usuario
+#### Ver si seguimos un usuario y si dicho usuario nos sigue
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34725430#overview
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/66bf429bc43184b8e0c098dbafd30e897cef144a)
+
+![image](https://user-images.githubusercontent.com/6091588/225436296-54504b7b-39b6-4785-8117-f68b84d86a35.png)
+
+#### Info de seguidores en el listado de usuarios
+
+
+
+
 
 
 
