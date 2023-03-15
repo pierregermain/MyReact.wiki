@@ -211,9 +211,9 @@ La info que se guarda en DB es la siguiente
 
 ### Listado de usuarios que sigue un usuario
 
-Controlador: https://github.com/pierregermain/MyReact/blob/3f5cce80b2a3e6cb8319bd50067c125444258586/api-rest-red-social/controller/followController.js#L95
+[Controlador](https://github.com/pierregermain/MyReact/blob/3f5cce80b2a3e6cb8319bd50067c125444258586/api-rest-red-social/controller/followController.js#L95)
 
-Route: https://github.com/pierregermain/MyReact/blob/3f5cce80b2a3e6cb8319bd50067c125444258586/api-rest-red-social/routes/followRouter.js#L10
+[Route](https://github.com/pierregermain/MyReact/blob/3f5cce80b2a3e6cb8319bd50067c125444258586/api-rest-red-social/routes/followRouter.js#L10)
 
 [Añadimos pagination](https://github.com/pierregermain/MyReact/commit/b478f919070008c0dfcc9e3b70b96116accb0c63)
 
