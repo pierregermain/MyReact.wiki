@@ -180,6 +180,23 @@ Mandamos nuestro token de Authentication. Este lo recibimos mediante las siguien
   const identity = req.user;
 ```
 
+#### Ejemplo
+
+Estamos conectados con nuestro usuario p13 (su ID termina en 42e) y queremos seguir al usuario victor (su ID termina en ad1b).
+
+Nuestro token de conexión lo mandamos así:
+
+![image](https://user-images.githubusercontent.com/6091588/225301183-aa063069-742b-4c28-99de-c03d04243fab.png)
+
+y el usuario que queremos seguir lo mandamos en el campo followed
+
+![image](https://user-images.githubusercontent.com/6091588/225301319-6740d93b-60a1-4c89-bfaf-b6d971cb1763.png)
+
+La info que nos devuelve el servicio es la siguiente
+
+![image](https://user-images.githubusercontent.com/6091588/225301834-de4ecf78-4327-45bf-bf7e-6437e7b61fec.png)
+
+
 
 
 ### Borrar follow
