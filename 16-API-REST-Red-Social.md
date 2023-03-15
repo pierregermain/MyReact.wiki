@@ -196,6 +196,10 @@ La info que nos devuelve el servicio es la siguiente
 
 ![image](https://user-images.githubusercontent.com/6091588/225301834-de4ecf78-4327-45bf-bf7e-6437e7b61fec.png)
 
+La info que se guarda en DB es la siguiente
+
+![image](https://user-images.githubusercontent.com/6091588/225302032-6dd8b511-17c6-42b9-a532-8337c9b9e6ae.png)
+
 
 
 
