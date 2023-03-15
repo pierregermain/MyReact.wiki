@@ -215,3 +215,9 @@ Controlador: https://github.com/pierregermain/MyReact/blob/3f5cce80b2a3e6cb8319b
 
 Route: https://github.com/pierregermain/MyReact/blob/3f5cce80b2a3e6cb8319bd50067c125444258586/api-rest-red-social/routes/followRouter.js#L10
 
+[Añadimos pagination](https://github.com/pierregermain/MyReact/commit/b478f919070008c0dfcc9e3b70b96116accb0c63)
+
+Ejemplo: Sacar la pagina dos del listado
+
+![image](https://user-images.githubusercontent.com/6091588/225332024-713bbdf7-387f-4ec7-83d4-0ba539d8aeb0.png)
+
