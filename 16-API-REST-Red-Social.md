@@ -62,6 +62,41 @@ A nivel de base de datos se guardará la entidad una vez que hagamos el registro
 
 ![image](https://user-images.githubusercontent.com/6091588/225290896-1e35c8ef-be2c-4e04-bfa5-60467c62b7e0.png)
 
+Creamos algunos usuarios
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<html>
+<head>
+	
+	
+	<title></title>
+	<meta name="generator" content="LibreOffice 6.4.7.2 (Linux)"/>
+	<style type="text/css">
+		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
+		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
+		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
+		comment { display:none;  } 
+	</style>
+	
+</head>
+
+<body>
+
+
+_id | created_at | email | image | name | nick | password | role | surname
+-- | -- | -- | -- | -- | -- | -- | -- | --
+6411a63a8585efd043e5342e | 2023-03-15T11:04:26.691Z | p13@example.com | default.png | pierre | p13 | $2b$10$7qwfTirgBdDkLvBuZA62AuAljQD5uEzxJCy31eQN2H0Gzu8iKin3W | role_user | germain
+6411a69e8585efd043e53431 | 2023-03-15T11:06:06.470Z | arnold@example.com | default.png | arnold | arnold | $2b$10$i4rikQ467riXAtNNAPPgWuPIzKviFe.v3WRCpRWhTYLObQAYr1DMy | role_user | schwarzenegger
+6411a6af8585efd043e53434 | 2023-03-15T11:06:23.719Z | neo@example.com | default.png | neo | neo | $2b$10$ga9YB5P5DmAeNbzt81Ftk.ICut9KKwZ9E7cunu/b.tlRZqZVVk31K | role_user | martix
+6411a6cc8585efd043e53437 | 2023-03-15T11:06:52.336Z | trinity@example.com | default.png | trinity | trinity | $2b$10$7O2Tu1W6OSdz10t4Q1iqAOMFT745gUnDeqFXfeVsBbNrhwDDq6cL. | role_user | matrix
+
+
+</body>
+
+</html>
+
+
 
 ## Otras funcionalidades
 
