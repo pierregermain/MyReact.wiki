@@ -228,6 +228,12 @@ Ejemplo: Sacar la pagina dos del listado
 
 ![image](https://user-images.githubusercontent.com/6091588/225376956-b7bcec27-f42e-45c5-b231-ed1be6efff8c.png)
 
+### Otras funcionalidad
+
+ - Ver si seguimos un usuario
+
+https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34725430#overview
+
 
 
 
