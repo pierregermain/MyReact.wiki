@@ -276,7 +276,11 @@ Ejemplo: Sacar la pagina dos del listado
 # Entidad Publicaciones
 
 ## Save
-[Creación de la ruta](https://github.com/pierregermain/MyReact/commit/ad3f2cc864b9d091fb89fbf0b8fff2d802cf0291)
+[Creación de la ruta](https://github.com/pierregermain/MyReact/commit/ad3f2cc864b9d091fb89fbf0b8fff2d802cf0291) y su [funcionalidad](https://github.com/pierregermain/MyReact/commit/23f0d8604c0aa63bdf34c4ef4ed1f406117886a5)
+
+![image](https://user-images.githubusercontent.com/6091588/225906106-e1080d4e-53df-4fb5-873a-d0bdccbf8275.png)
+
+![image](https://user-images.githubusercontent.com/6091588/225906241-712cb1c1-b445-431e-bf4b-0c97179d41b1.png)
 
 
 
