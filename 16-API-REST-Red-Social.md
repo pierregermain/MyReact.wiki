@@ -282,6 +282,13 @@ Ejemplo: Sacar la pagina dos del listado
 
 ![image](https://user-images.githubusercontent.com/6091588/225906241-712cb1c1-b445-431e-bf4b-0c97179d41b1.png)
 
+## Detail
+
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/c4400803d63347731d06431062e7567de5906759)
+
+![image](https://user-images.githubusercontent.com/6091588/225978136-7fa17f93-f3ac-4ac5-817d-604f9077fc7a.png)
+
+
 
 
 
