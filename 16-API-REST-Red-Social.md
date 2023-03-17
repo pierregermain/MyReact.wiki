@@ -288,7 +288,11 @@ Ejemplo: Sacar la pagina dos del listado
 
 ![image](https://user-images.githubusercontent.com/6091588/225978136-7fa17f93-f3ac-4ac5-817d-604f9077fc7a.png)
 
+## Borrar
 
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/a984df7c24546ef6fc1a7eb51b82f290b92de98f)
+
+![image](https://user-images.githubusercontent.com/6091588/226042590-e24d4535-6bc0-40ae-ac43-b228b6810980.png)
 
 
 
