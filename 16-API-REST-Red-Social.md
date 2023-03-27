@@ -303,4 +303,25 @@ Ejemplo: Sacar la pagina dos del listado
 
 ## Añadir imagen
 
-https://www.udemy.com/course/master-en-react-aprender-reactjs-hooks-mern-nodejs-jwt/learn/lecture/34759754#overview
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/92abae0c89bf8acc2b6ae7fbec7aff26ed34e1d2)
+
+Postman
+
+![image](https://user-images.githubusercontent.com/6091588/227920430-00c4c43c-1273-4507-a392-f8d70b9f91c3.png)
+![image](https://user-images.githubusercontent.com/6091588/227920496-d19505e5-f33e-4585-93c9-0bd8990d7271.png)
+![image](https://user-images.githubusercontent.com/6091588/227920536-c5013731-5249-4e74-a72d-3c55b3323a33.png)
+
+Sistema de ficheros
+![image](https://user-images.githubusercontent.com/6091588/227920670-fb3fc89b-ef20-406d-a042-a32299837e6e.png)
+
+Mongo DB
+
+![image](https://user-images.githubusercontent.com/6091588/227920813-0807089b-2c93-43eb-bd5a-86c7ce5a93f7.png)
+
+
+## Devolver imagen
+
+
+
+
+
