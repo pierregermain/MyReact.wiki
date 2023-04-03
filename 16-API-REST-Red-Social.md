@@ -321,7 +321,12 @@ Mongo DB
 
 ## Devolver imagen
 
-259
+Ejemplo:
+
+![image](https://user-images.githubusercontent.com/6091588/229468963-36e88177-ad07-4f5d-aa69-f6b4b0ffb6ba.png)
+
+
+[Commit relacionado](https://github.com/pierregermain/MyReact/commit/fa91aa114402c964f8c2287b3cc322ff2f440192)
 
 
 
